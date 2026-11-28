@@ -22,6 +22,8 @@ concept as mastered without graded answers.
 | Review 3 (Lessons 7–9) | 2026-11-26 | 5 (in January / on the 6th / at 9:30; since 2022 / for almost four years; during the meeting / while my manager was talking; correct 'waiting you since twenty minutes … arrive until 8:45'; own sentences with by and until) | Awaiting answers |
 | Preposition Lesson 10 (to/toward(s)/from) | 2026-11-27 | 5 (went ___ home; arrived ___ Frankfurt; hikers walked toward the summit but turned back; correct 'My friend come from Tainan yesterday'; explain sailing to vs. toward Penghu) | Awaiting answers |
 | Preposition Lesson 11 (into/out of/onto/off) | 2026-11-28 | 5 (get ___ the car; get ___ the train at Banqiao; climbed onto the rock; correct 'got down the bus'; explain jumped into vs. is in the lake) | Awaiting answers |
+| Preposition Lesson 12 (across/through/along/past) | 2026-11-29 | 5 (road to Hualien ___ tunnels; walk ___ the road (scooters); ride ___ the Tamsui River; correct 'walked pass the bookstore'; explain across the square vs. through the market) | Awaiting answers |
+| Review 4 (Lessons 10–12) | 2026-11-29 | 5 (go ___ home (no preposition); get into / out of the taxi; typhoon moving toward the east coast; correct 'got down the MRT and walked across the underground tunnel'; own two sentences with from/to/past/along/across/through/off) | Awaiting answers |
 
 ## Graded results
 
