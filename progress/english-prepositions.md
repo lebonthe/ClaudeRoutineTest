@@ -7,14 +7,15 @@ to the learner.
 
 ## Curriculum position
 
-- Current stage: **Stage 3 — Direction and movement** (Stage 1 = Lessons 1–6, Stage 2 = Lessons 7–9)
+- Current stage: **Stage 4 — Commonly confused prepositions** (Stage 1 = Lessons 1–6, Stage 2 = Lessons 7–9, Stage 3 = Lessons 10–12)
 - Lesson 7 (`in / on / at` for time) given 2026-11-24 with Cumulative Assessment 1 (Lessons 1–7, 7 questions); unanswered.
 - Lesson 8 (`for / since / during / while`) given 2026-11-25; quiz unanswered.
 - Lesson 9 (`by / until / before / after`) given 2026-11-26 with Review 3 (Lessons 7–9, 5 questions); unanswered.
 - Lesson 10 (`to / toward(s) / from`) given 2026-11-27; quiz unanswered. Stage 3 started.
 - Lesson 11 (`into / out of / onto / off`) given 2026-11-28; quiz unanswered.
 - Lesson 12 (`across / through / along / past`) given 2026-11-29 with Review 4 (Lessons 10–12, 5 questions); unanswered.
-- Next lesson planned: Lesson 13 (Stage 3 continues: up / down / over / around as movement, or Stage 4 entry depending on answers); no answers received yet.
+- Lesson 13 (`by / with / in / on` for means, tools and methods) given 2026-11-30; quiz unanswered. Stage 4 started (no answers received, so pace kept by plan).
+- Next lesson planned: Lesson 14 (Stage 4, another commonly confused set) followed by Cumulative Assessment 2 (Lessons 8–14).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -37,6 +38,7 @@ to the learner.
 | 10 | 2026-11-27 | to / toward(s) / from | arrow model: to = reaches the target, toward(s) = points in a direction (may not arrive; US toward / UK towards), from = starting point; from…to for routes; tickets/trains/flights to + destination; to for recipient/attitude (kind to), towards for attitude to; mistakes: go to home → go home (home/here/there/downtown/abroad are adverbs), arrive to → arrive in (city)/at (point) or get to / reach (no to), I come from Taipei yesterday → came back / got back from; mnemonic 到了用 to,往那邊用 toward,出發點用 from;回家 go home 不加 to | briefings/2026-11-27.html |
 | 11 | 2026-11-28 | into / out of / onto / off | container vs. platform in motion: into = outside→inside a container, out of = inside→outside, onto = up onto a surface, off = away from a surface; small vehicles you can only sit in (car, taxi, small boat) → get in(to) / get out of, big walk-around vehicles and things you sit on (bus, train, MRT, plane, ship, scooter, bike) → get on / get off; into vs. in after movement verbs (both used, into clearer; after be only in); mistakes: get down the bus (下車) → get off, get on the taxi → get in(to), enter into the room → enter the room (enter into only for agreements); run into = meet by chance; mnemonic 坐著不能站,進出 in/out;能走或騎著,上下 on/off;enter 直接接地點 | briefings/2026-11-28.html |
 | 12 | 2026-11-29 | across / through / along / past | path shape: across = flat surface/line side to side (street, river, bridge, square, country), through = enclosed 3D space in one end out the other (tunnel, forest, crowd, door, window), along = following the length (river, coast, road), past = going by a point and beyond without stopping; across vs. through the park both OK (through = inside feel); along vs. across the island; past vs. to; mistakes: across the tunnel → through, go through the street (過馬路) → cross / walk across (not cross across), walk pass → past (passed = verb); mnemonic 過橋過馬路用 across,鑽隧道擠人群用 through;沿河沿海用 along,路過不進用 past | briefings/2026-11-29.html |
+| 13 | 2026-11-30 | by / with / in / on (means, tools, methods) | category vs. object vs. medium: by + bare noun = method (by bus/MRT/train/email/phone/card/hand/post), with + a/my/the + tool held in the hand (with a knife/pen/key/my card), in = medium or form (in cash, in pen/pencil/ink, in English, in writing); adding my/the switches by → on/in (on the bus, on the 8:15 train, in my car); on foot; in person; by card vs. with my card both fine (focus differs); by hand vs. with my left hand; mistakes: by my scooter → by scooter / on my scooter, pay by cash → pay in cash / pay cash, say it by English / write by pen → in English, with a pen / in pen; by Sunday = deadline (Lesson 9) not method; mnemonic 勾選方式用 by,手拿工具用 with;語言現金和筆跡,裝在形式用 in;走路記得 on foot | briefings/2026-11-30.html |
 
 ## Mastery status
 
@@ -55,3 +57,4 @@ to the learner.
 | to / toward(s) / from | Taught, not yet assessed | Quiz pending |
 | into / out of / onto / off | Taught, not yet assessed | Quiz pending |
 | across / through / along / past | Taught, not yet assessed | Quiz + Review 4 pending |
+| by / with / in / on (means) | Taught, not yet assessed | Quiz pending |
