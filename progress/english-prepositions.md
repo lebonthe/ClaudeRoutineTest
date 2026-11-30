@@ -15,12 +15,13 @@ to the learner.
 - Lesson 11 (`into / out of / onto / off`) given 2026-11-28; quiz unanswered.
 - Lesson 12 (`across / through / along / past`) given 2026-11-29 with Review 4 (Lessons 10–12, 5 questions); unanswered.
 - Lesson 13 (`by / with / in / on` for means, tools and methods) given 2026-11-30; quiz unanswered. Stage 4 started (no answers received, so pace kept by plan).
-- Next lesson planned: Lesson 14 (Stage 4, another commonly confused set) followed by Cumulative Assessment 2 (Lessons 8–14).
+- Lesson 14 (`for / to`: purpose and recipient) given 2026-12-01 with Cumulative Assessment 2 (Lessons 8–14, 7 questions); unanswered.
+- Next lesson planned: Lesson 15 (Stage 4, another commonly confused set) followed by Review 5 (Lessons 13–15).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
 - Review 4 (Lessons 10–12) given 2026-11-29; unanswered.
-- Next review: after Lesson 15 (Lessons 13–15). Next cumulative assessment: after Lesson 14 (Lessons 8–14).
+- Next review: after Lesson 15 (Lessons 13–15). Cumulative Assessment 2 given 2026-12-01; next cumulative assessment after Lesson 21.
 
 ## Completed lessons
 
@@ -39,6 +40,7 @@ to the learner.
 | 11 | 2026-11-28 | into / out of / onto / off | container vs. platform in motion: into = outside→inside a container, out of = inside→outside, onto = up onto a surface, off = away from a surface; small vehicles you can only sit in (car, taxi, small boat) → get in(to) / get out of, big walk-around vehicles and things you sit on (bus, train, MRT, plane, ship, scooter, bike) → get on / get off; into vs. in after movement verbs (both used, into clearer; after be only in); mistakes: get down the bus (下車) → get off, get on the taxi → get in(to), enter into the room → enter the room (enter into only for agreements); run into = meet by chance; mnemonic 坐著不能站,進出 in/out;能走或騎著,上下 on/off;enter 直接接地點 | briefings/2026-11-28.html |
 | 12 | 2026-11-29 | across / through / along / past | path shape: across = flat surface/line side to side (street, river, bridge, square, country), through = enclosed 3D space in one end out the other (tunnel, forest, crowd, door, window), along = following the length (river, coast, road), past = going by a point and beyond without stopping; across vs. through the park both OK (through = inside feel); along vs. across the island; past vs. to; mistakes: across the tunnel → through, go through the street (過馬路) → cross / walk across (not cross across), walk pass → past (passed = verb); mnemonic 過橋過馬路用 across,鑽隧道擠人群用 through;沿河沿海用 along,路過不進用 past | briefings/2026-11-29.html |
 | 13 | 2026-11-30 | by / with / in / on (means, tools, methods) | category vs. object vs. medium: by + bare noun = method (by bus/MRT/train/email/phone/card/hand/post), with + a/my/the + tool held in the hand (with a knife/pen/key/my card), in = medium or form (in cash, in pen/pencil/ink, in English, in writing); adding my/the switches by → on/in (on the bus, on the 8:15 train, in my car); on foot; in person; by card vs. with my card both fine (focus differs); by hand vs. with my left hand; mistakes: by my scooter → by scooter / on my scooter, pay by cash → pay in cash / pay cash, say it by English / write by pen → in English, with a pen / in pen; by Sunday = deadline (Lesson 9) not method; mnemonic 勾選方式用 by,手拿工具用 with;語言現金和筆跡,裝在形式用 in;走路記得 on foot | briefings/2026-11-30.html |
+| 14 | 2026-12-01 | for / to (purpose and recipient) | arrow vs. gift box: to = reaches (place, person receiving: give/send/lend/show/tell/explain/say/pass to; to + verb for purpose), for = label (who it is meant for: buy/make/cook/get/book for; for + noun or -ing for purpose/function); never for + base verb; explain/say/describe something to someone, only tell takes the person directly; important to me (opinion) vs. good/important for me (benefit); wrote a letter to vs. for my grandmother; mnemonic 動詞前面用 to,名詞前面才用 for;交到手上用 to,為你準備用 for | briefings/2026-12-01.html |
 
 ## Mastery status
 
@@ -58,3 +60,4 @@ to the learner.
 | into / out of / onto / off | Taught, not yet assessed | Quiz pending |
 | across / through / along / past | Taught, not yet assessed | Quiz + Review 4 pending |
 | by / with / in / on (means) | Taught, not yet assessed | Quiz pending |
+| for / to (purpose, recipient) | Taught, not yet assessed | Quiz + Cumulative Assessment 2 pending |
