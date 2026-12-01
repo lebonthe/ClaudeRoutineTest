@@ -16,12 +16,14 @@ to the learner.
 - Lesson 12 (`across / through / along / past`) given 2026-11-29 with Review 4 (Lessons 10–12, 5 questions); unanswered.
 - Lesson 13 (`by / with / in / on` for means, tools and methods) given 2026-11-30; quiz unanswered. Stage 4 started (no answers received, so pace kept by plan).
 - Lesson 14 (`for / to`: purpose and recipient) given 2026-12-01 with Cumulative Assessment 2 (Lessons 8–14, 7 questions); unanswered.
-- Next lesson planned: Lesson 15 (Stage 4, another commonly confused set) followed by Review 5 (Lessons 13–15).
+- Lesson 15 (`about / of`: topic vs. content and connection) given 2026-12-02 with Review 5 (Lessons 13–15, 5 questions); unanswered.
+- Next lesson planned: Lesson 16 (Stage 4: common verb + preposition combinations, e.g. depend on / listen to / wait for).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
 - Review 4 (Lessons 10–12) given 2026-11-29; unanswered.
-- Next review: after Lesson 15 (Lessons 13–15). Cumulative Assessment 2 given 2026-12-01; next cumulative assessment after Lesson 21.
+- Review 5 (Lessons 13–15) given 2026-12-02; unanswered.
+- Next review: after Lesson 18 (Lessons 16–18). Cumulative Assessment 2 given 2026-12-01; next cumulative assessment after Lesson 21.
 
 ## Completed lessons
 
@@ -41,6 +43,7 @@ to the learner.
 | 12 | 2026-11-29 | across / through / along / past | path shape: across = flat surface/line side to side (street, river, bridge, square, country), through = enclosed 3D space in one end out the other (tunnel, forest, crowd, door, window), along = following the length (river, coast, road), past = going by a point and beyond without stopping; across vs. through the park both OK (through = inside feel); along vs. across the island; past vs. to; mistakes: across the tunnel → through, go through the street (過馬路) → cross / walk across (not cross across), walk pass → past (passed = verb); mnemonic 過橋過馬路用 across,鑽隧道擠人群用 through;沿河沿海用 along,路過不進用 past | briefings/2026-11-29.html |
 | 13 | 2026-11-30 | by / with / in / on (means, tools, methods) | category vs. object vs. medium: by + bare noun = method (by bus/MRT/train/email/phone/card/hand/post), with + a/my/the + tool held in the hand (with a knife/pen/key/my card), in = medium or form (in cash, in pen/pencil/ink, in English, in writing); adding my/the switches by → on/in (on the bus, on the 8:15 train, in my car); on foot; in person; by card vs. with my card both fine (focus differs); by hand vs. with my left hand; mistakes: by my scooter → by scooter / on my scooter, pay by cash → pay in cash / pay cash, say it by English / write by pen → in English, with a pen / in pen; by Sunday = deadline (Lesson 9) not method; mnemonic 勾選方式用 by,手拿工具用 with;語言現金和筆跡,裝在形式用 in;走路記得 on foot | briefings/2026-11-30.html |
 | 14 | 2026-12-01 | for / to (purpose and recipient) | arrow vs. gift box: to = reaches (place, person receiving: give/send/lend/show/tell/explain/say/pass to; to + verb for purpose), for = label (who it is meant for: buy/make/cook/get/book for; for + noun or -ing for purpose/function); never for + base verb; explain/say/describe something to someone, only tell takes the person directly; important to me (opinion) vs. good/important for me (benefit); wrote a letter to vs. for my grandmother; mnemonic 動詞前面用 to,名詞前面才用 for;交到手上用 to,為你準備用 for | briefings/2026-12-01.html |
+| 15 | 2026-12-02 | about / of (topic vs. content, part, connection) | circling vs. connecting line: about = circle around a topic (talk/worry/excited about, a book/film/article about, about = approximately), of = line to content/part/source (a photo/map/painting of, half/most/some of, the largest of, proud/afraid/tired/full/aware of); think about (consider) vs. think of (idea appears; What do you think of…?), hear about (news/details) vs. hear of (know it exists), remind of (associate) vs. remind about (reminder), dream of/about; mistakes: discuss about → discuss / talk about, proud for → proud of (happy for), a picture about → a picture of; mnemonic 圍著聊用 about,連著它用 of;照片拍的是它用 of,文章寫的是它用 about | briefings/2026-12-02.html |
 
 ## Mastery status
 
@@ -61,3 +64,4 @@ to the learner.
 | across / through / along / past | Taught, not yet assessed | Quiz + Review 4 pending |
 | by / with / in / on (means) | Taught, not yet assessed | Quiz pending |
 | for / to (purpose, recipient) | Taught, not yet assessed | Quiz + Cumulative Assessment 2 pending |
+| about / of (topic vs. content) | Taught, not yet assessed | Quiz + Review 5 pending |

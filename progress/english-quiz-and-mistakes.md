@@ -27,6 +27,8 @@ concept as mastered without graded answers.
 | Preposition Lesson 13 (by/with/in/on means) | 2026-11-30 | 5 (to Tainan ___ high-speed rail; paid by cash vs. in cash; came ___ foot; correct 'writes letters by a fountain pen'; explain send it by post vs. with my brother) | Awaiting answers |
 | Preposition Lesson 14 (for/to) | 2026-12-01 | 5 (went to FamilyMart ___ pay; explain … to me; booked a table ___ all of us; correct 'came to Germany for learn'; explain wrote a card to vs. for Lena) | Awaiting answers |
 | Cumulative Assessment 2 (Lessons 8–14) | 2026-12-01 | 7 (since 2019 / for six years; by Thursday / until 6 p.m.; correct 'arrived to Frankfurt… went to home'; get off the MRT / get into a taxi; through a tunnel / along the coast; correct 'paid by cash… by a pen'; own sentences with to + verb and buy … for) | Awaiting answers |
+| Preposition Lesson 15 (about/of) | 2026-12-02 | 5 (a photo ___ Neuschwanstein; never heard ___ that band; thinking of vs. about a name; correct 'discussed about the new schedule'; explain heard about the typhoon vs. heard of that typhoon) | Awaiting answers |
+| Review 5 (Lessons 13–15) | 2026-12-02 | 5 (to work ___ MRT / ___ my friend's scooter; send the photos ___ me / print them ___ my grandmother; correct 'paid by cash … by a pen'; proud ___ his garden / talks ___ it; own sentences with for + person and about + topic) | Awaiting answers |
 
 ## Graded results
 
