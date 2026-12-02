@@ -17,7 +17,8 @@ to the learner.
 - Lesson 13 (`by / with / in / on` for means, tools and methods) given 2026-11-30; quiz unanswered. Stage 4 started (no answers received, so pace kept by plan).
 - Lesson 14 (`for / to`: purpose and recipient) given 2026-12-01 with Cumulative Assessment 2 (Lessons 8–14, 7 questions); unanswered.
 - Lesson 15 (`about / of`: topic vs. content and connection) given 2026-12-02 with Review 5 (Lessons 13–15, 5 questions); unanswered.
-- Next lesson planned: Lesson 16 (Stage 4: common verb + preposition combinations, e.g. depend on / listen to / wait for).
+- Lesson 16 (verb + preposition hooks: listen to / look at / wait for / depend on / belong to vs. no-preposition verbs discuss / enter / reach / marry / contact) given 2026-12-03; quiz unanswered.
+- Next lesson planned: Lesson 17 (Stage 4, continuing commonly confused prepositions; adjust once answers arrive).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -44,6 +45,7 @@ to the learner.
 | 13 | 2026-11-30 | by / with / in / on (means, tools, methods) | category vs. object vs. medium: by + bare noun = method (by bus/MRT/train/email/phone/card/hand/post), with + a/my/the + tool held in the hand (with a knife/pen/key/my card), in = medium or form (in cash, in pen/pencil/ink, in English, in writing); adding my/the switches by → on/in (on the bus, on the 8:15 train, in my car); on foot; in person; by card vs. with my card both fine (focus differs); by hand vs. with my left hand; mistakes: by my scooter → by scooter / on my scooter, pay by cash → pay in cash / pay cash, say it by English / write by pen → in English, with a pen / in pen; by Sunday = deadline (Lesson 9) not method; mnemonic 勾選方式用 by,手拿工具用 with;語言現金和筆跡,裝在形式用 in;走路記得 on foot | briefings/2026-11-30.html |
 | 14 | 2026-12-01 | for / to (purpose and recipient) | arrow vs. gift box: to = reaches (place, person receiving: give/send/lend/show/tell/explain/say/pass to; to + verb for purpose), for = label (who it is meant for: buy/make/cook/get/book for; for + noun or -ing for purpose/function); never for + base verb; explain/say/describe something to someone, only tell takes the person directly; important to me (opinion) vs. good/important for me (benefit); wrote a letter to vs. for my grandmother; mnemonic 動詞前面用 to,名詞前面才用 for;交到手上用 to,為你準備用 for | briefings/2026-12-01.html |
 | 15 | 2026-12-02 | about / of (topic vs. content, part, connection) | circling vs. connecting line: about = circle around a topic (talk/worry/excited about, a book/film/article about, about = approximately), of = line to content/part/source (a photo/map/painting of, half/most/some of, the largest of, proud/afraid/tired/full/aware of); think about (consider) vs. think of (idea appears; What do you think of…?), hear about (news/details) vs. hear of (know it exists), remind of (associate) vs. remind about (reminder), dream of/about; mistakes: discuss about → discuss / talk about, proud for → proud of (happy for), a picture about → a picture of; mnemonic 圍著聊用 about,連著它用 of;照片拍的是它用 of,文章寫的是它用 about | briefings/2026-12-02.html |
+| 16 | 2026-12-03 | verb + preposition hooks (listen to / look at / wait for / depend on / belong to) vs. verbs that take the object directly (discuss / enter / reach / marry / contact / mention) | hook model: verbs that only describe your side need a hook (to = arrow, at = point, for = purpose, on = support); verbs that already contain 到/進/關於 take no preposition; hear vs. listen to, see/watch vs. look at, await vs. wait for, discuss vs. talk about, reach vs. arrive at/in / get to, call/contact vs. talk to; look at/for/after, wait for/on; mistakes: listening music, discussed about, contact with me, depend of (Spanish depender de); mnemonic 聽要 to、看要 at、等要 for、靠要 on;討論、進入、到達、結婚、聯絡通通不用鉤 | briefings/2026-12-03.html |
 
 ## Mastery status
 
@@ -65,3 +67,4 @@ to the learner.
 | by / with / in / on (means) | Taught, not yet assessed | Quiz pending |
 | for / to (purpose, recipient) | Taught, not yet assessed | Quiz + Cumulative Assessment 2 pending |
 | about / of (topic vs. content) | Taught, not yet assessed | Quiz + Review 5 pending |
+| verb + preposition hooks vs. no-preposition verbs | Taught, not yet assessed | Quiz pending |
