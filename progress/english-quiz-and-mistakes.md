@@ -30,6 +30,7 @@ concept as mastered without graded answers.
 | Preposition Lesson 15 (about/of) | 2026-12-02 | 5 (a photo ___ Neuschwanstein; never heard ___ that band; thinking of vs. about a name; correct 'discussed about the new schedule'; explain heard about the typhoon vs. heard of that typhoon) | Awaiting answers |
 | Review 5 (Lessons 13–15) | 2026-12-02 | 5 (to work ___ MRT / ___ my friend's scooter; send the photos ___ me / print them ___ my grandmother; correct 'paid by cash … by a pen'; proud ___ his garden / talks ___ it; own sentences with for + person and about + topic) | Awaiting answers |
 | Preposition Lesson 16 (verb + preposition hooks) | 2026-12-03 | 5 (can't ___ the announcement: listen/hear/listen at; reached / reached to / reached Ø the summit; depends of/on/Ø; correct 'discussed about the new app design'; Look the screen / Watch at / Look at the screen) | Awaiting answers |
+| Preposition Lesson 17 (adjective + preposition) | 2026-12-04 | 5 (good ___ fixing bikes: in/at/on; ready ___ the hike: to/for/at; famous ___ its harbour / different ___ Taipei's; correct 'very interesting about Japanese culture … similar with Taiwanese culture'; explain tired of hiking vs. tired from hiking) | Awaiting answers |
 
 ## Graded results
 
