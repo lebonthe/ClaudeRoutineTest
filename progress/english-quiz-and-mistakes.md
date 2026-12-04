@@ -31,6 +31,8 @@ concept as mastered without graded answers.
 | Review 5 (Lessons 13–15) | 2026-12-02 | 5 (to work ___ MRT / ___ my friend's scooter; send the photos ___ me / print them ___ my grandmother; correct 'paid by cash … by a pen'; proud ___ his garden / talks ___ it; own sentences with for + person and about + topic) | Awaiting answers |
 | Preposition Lesson 16 (verb + preposition hooks) | 2026-12-03 | 5 (can't ___ the announcement: listen/hear/listen at; reached / reached to / reached Ø the summit; depends of/on/Ø; correct 'discussed about the new app design'; Look the screen / Watch at / Look at the screen) | Awaiting answers |
 | Preposition Lesson 17 (adjective + preposition) | 2026-12-04 | 5 (good ___ fixing bikes: in/at/on; ready ___ the hike: to/for/at; famous ___ its harbour / different ___ Taipei's; correct 'very interesting about Japanese culture … similar with Taiwanese culture'; explain tired of hiking vs. tired from hiking) | Awaiting answers |
+| Preposition Lesson 18 (noun + preposition) | 2026-12-05 | 5 (reason ___ the typhoon holiday: of/for/to; cure ___ / cause ___ this disease; increase ___ electricity prices / ___ about 10%; correct 'key of success … answer of many problems'; explain difference between vs. interest in) | Awaiting answers |
+| Review 6 (Lessons 16–18) | 2026-12-05 | 5 (discussed about / discussed / discussion of; good ___ math, afraid ___ dogs, listens ___ music; famous ___ night views / reason ___ my trip; correct 'interesting about learning Hakka … depends of my free time'; own sentences with wait for / similar to / a solution to) | Awaiting answers |
 
 ## Graded results
 

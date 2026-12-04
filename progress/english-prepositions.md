@@ -19,13 +19,15 @@ to the learner.
 - Lesson 15 (`about / of`: topic vs. content and connection) given 2026-12-02 with Review 5 (Lessons 13–15, 5 questions); unanswered.
 - Lesson 16 (verb + preposition hooks: listen to / look at / wait for / depend on / belong to vs. no-preposition verbs discuss / enter / reach / marry / contact) given 2026-12-03; quiz unanswered.
 - Lesson 17 (adjective + preposition: good at / interested in / afraid of / worried about / famous for / ready for / responsible for / different from / similar to / close to) given 2026-12-04; quiz unanswered.
-- Next lesson planned: Lesson 18 (Stage 4, continuing; then Review 6 of Lessons 16–18; adjust once answers arrive).
+- Lesson 18 (noun + preposition: reason for / solution to / key to / access to / answer to / interest in / increase, drop in / demand, need for / difference between / attitude to(wards) / damage to) given 2026-12-05 with Review 6 (Lessons 16–18, 5 questions); unanswered.
+- Next lesson planned: Lesson 19 (Stage 4 continuing — remaining commonly confused pairs, e.g. at / in / to with arrival and destinations; adjust once answers arrive).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
 - Review 4 (Lessons 10–12) given 2026-11-29; unanswered.
 - Review 5 (Lessons 13–15) given 2026-12-02; unanswered.
-- Next review: after Lesson 18 (Lessons 16–18). Cumulative Assessment 2 given 2026-12-01; next cumulative assessment after Lesson 21.
+- Review 6 (Lessons 16–18) given 2026-12-05; unanswered.
+- Next review: after Lesson 21 (Lessons 19–21). Cumulative Assessment 2 given 2026-12-01; next cumulative assessment after Lesson 21.
 
 ## Completed lessons
 
@@ -48,6 +50,7 @@ to the learner.
 | 15 | 2026-12-02 | about / of (topic vs. content, part, connection) | circling vs. connecting line: about = circle around a topic (talk/worry/excited about, a book/film/article about, about = approximately), of = line to content/part/source (a photo/map/painting of, half/most/some of, the largest of, proud/afraid/tired/full/aware of); think about (consider) vs. think of (idea appears; What do you think of…?), hear about (news/details) vs. hear of (know it exists), remind of (associate) vs. remind about (reminder), dream of/about; mistakes: discuss about → discuss / talk about, proud for → proud of (happy for), a picture about → a picture of; mnemonic 圍著聊用 about,連著它用 of;照片拍的是它用 of,文章寫的是它用 about | briefings/2026-12-02.html |
 | 16 | 2026-12-03 | verb + preposition hooks (listen to / look at / wait for / depend on / belong to) vs. verbs that take the object directly (discuss / enter / reach / marry / contact / mention) | hook model: verbs that only describe your side need a hook (to = arrow, at = point, for = purpose, on = support); verbs that already contain 到/進/關於 take no preposition; hear vs. listen to, see/watch vs. look at, await vs. wait for, discuss vs. talk about, reach vs. arrive at/in / get to, call/contact vs. talk to; look at/for/after, wait for/on; mistakes: listening music, discussed about, contact with me, depend of (Spanish depender de); mnemonic 聽要 to、看要 at、等要 for、靠要 on;討論、進入、到達、結婚、聯絡通通不用鉤 | briefings/2026-12-03.html |
 | 17 | 2026-12-04 | adjective + preposition (good at / interested in / afraid of / worried about / famous for / ready for / responsible for / different from / similar to / close to) | direction model: at = point (skill), in = inside a field (interest), of = source (fear, pride), about = circling (worry), for = reason/purpose/label (famous, ready, responsible), from = moving apart (different), to = moving closer (similar, close, kind, married); good at vs. good for vs. good to vs. good with; afraid of vs. worried about; tired of vs. tired from; different from/to/than by region; close to vs. near (no to); mistakes: good in English, interested about / interesting in, different with / similar with; mnemonic 擅長打點 at,興趣走進 in;不同要分開 from,相似要靠近 to | briefings/2026-12-04.html |
+| 18 | 2026-12-05 | noun + preposition (reason for / solution to / key to / access to / answer to / interest in / increase in / demand for / difference between) | key-and-lock model: to = fits/reaches the problem (solution, answer, key, access, damage, attitude), for = reason/purpose/need (reason, need, demand), in = change inside a measure (increase/drop/change in prices; interest in), of = amount of change (an increase of 5%) or source (cause of), between = comparison; nouns usually keep the verb/adjective preposition but discuss → discussion about, answer → answer to, need → need for; reason for vs. cause of; mistakes: reason of, solution/answer of, key of success, increase of prices; mnemonic 鑰匙配鎖用 to,問理由用 for;尺上漲跌用 in,漲多少才用 of | briefings/2026-12-05.html |
 
 ## Mastery status
 
@@ -71,3 +74,4 @@ to the learner.
 | about / of (topic vs. content) | Taught, not yet assessed | Quiz + Review 5 pending |
 | verb + preposition hooks vs. no-preposition verbs | Taught, not yet assessed | Quiz pending |
 | adjective + preposition | Taught, not yet assessed | Quiz pending |
+| noun + preposition | Taught, not yet assessed | Quiz + Review 6 pending |
