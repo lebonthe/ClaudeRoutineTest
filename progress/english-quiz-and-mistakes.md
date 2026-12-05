@@ -33,6 +33,7 @@ concept as mastered without graded answers.
 | Preposition Lesson 17 (adjective + preposition) | 2026-12-04 | 5 (good ___ fixing bikes: in/at/on; ready ___ the hike: to/for/at; famous ___ its harbour / different ___ Taipei's; correct 'very interesting about Japanese culture … similar with Taiwanese culture'; explain tired of hiking vs. tired from hiking) | Awaiting answers |
 | Preposition Lesson 18 (noun + preposition) | 2026-12-05 | 5 (reason ___ the typhoon holiday: of/for/to; cure ___ / cause ___ this disease; increase ___ electricity prices / ___ about 10%; correct 'key of success … answer of many problems'; explain difference between vs. interest in) | Awaiting answers |
 | Review 6 (Lessons 16–18) | 2026-12-05 | 5 (discussed about / discussed / discussion of; good ___ math, afraid ___ dogs, listens ___ music; famous ___ night views / reason ___ my trip; correct 'interesting about learning Hakka … depends of my free time'; own sentences with wait for / similar to / a solution to) | Awaiting answers |
+| Preposition Lesson 19 (to/at/in destinations) | 2026-12-06 | 5 (flight ___ Frankfurt: arrives to/in/at; went ___ home (Ø); how can I ___ Taipei 101: arrive/get to/reach to; correct 'arrived to the airport … go to home'; explain arrived at Taichung Station vs. arrived in Taichung) | Awaiting answers |
 
 ## Graded results
 
