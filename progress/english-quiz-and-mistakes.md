@@ -35,6 +35,9 @@ concept as mastered without graded answers.
 | Review 6 (Lessons 16–18) | 2026-12-05 | 5 (discussed about / discussed / discussion of; good ___ math, afraid ___ dogs, listens ___ music; famous ___ night views / reason ___ my trip; correct 'interesting about learning Hakka … depends of my free time'; own sentences with wait for / similar to / a solution to) | Awaiting answers |
 | Preposition Lesson 19 (to/at/in destinations) | 2026-12-06 | 5 (flight ___ Frankfurt: arrives to/in/at; went ___ home (Ø); how can I ___ Taipei 101: arrive/get to/reach to; correct 'arrived to the airport … go to home'; explain arrived at Taichung Station vs. arrived in Taichung) | Awaiting answers |
 | Preposition Lesson 20 (in/on vehicles, get on/off/in/out of) | 2026-12-07 | 5 (phone fell out when I got ___ the taxi: off/out of/down from; still ___ the bus, get ___ at Zhongxiao Fuxing; sat in / was on / was at the plane; correct 'I sit scooter … take on the MRT'; explain meet you at the train vs. on the train) | Awaiting answers |
+| Preposition Lesson 21 (at work / in a meeting / on holiday) | 2026-12-08 | 5 (call back later, I'm ___ a meeting; ___ holiday until Monday; at school vs. in the school; correct 'on the work … in the phone'; met ___ a hiking trip / ___ a business trip ___ Munich) | Awaiting answers |
+| Review 7 (Lessons 19–21) | 2026-12-08 | 5 (arrived ___ Taoyuan Airport / got ___ Taipei; go ___ home; umbrella ___ the MRT / phone ___ the taxi; ___ work / ___ a call; correct 'in vacation … arrived to Osaka by the train') | Awaiting answers |
+| Cumulative Assessment 3 (Lessons 15–21) | 2026-12-08 | 8 (photo of / book about; discussed Ø; good at / interested in; reason for / solution to; arrives in Kaohsiung; get off the bus / get in(to) a taxi; on leave / at home with; free writing with ≥4 prepositions) | Awaiting answers |
 
 ## Graded results
 
