@@ -38,6 +38,7 @@ concept as mastered without graded answers.
 | Preposition Lesson 21 (at work / in a meeting / on holiday) | 2026-12-08 | 5 (call back later, I'm ___ a meeting; ___ holiday until Monday; at school vs. in the school; correct 'on the work … in the phone'; met ___ a hiking trip / ___ a business trip ___ Munich) | Awaiting answers |
 | Review 7 (Lessons 19–21) | 2026-12-08 | 5 (arrived ___ Taoyuan Airport / got ___ Taipei; go ___ home; umbrella ___ the MRT / phone ___ the taxi; ___ work / ___ a call; correct 'in vacation … arrived to Osaka by the train') | Awaiting answers |
 | Cumulative Assessment 3 (Lessons 15–21) | 2026-12-08 | 8 (photo of / book about; discussed Ø; good at / interested in; reason for / solution to; arrives in Kaohsiung; get off the bus / get in(to) a taxi; on leave / at home with; free writing with ≥4 prepositions) | Awaiting answers |
+| Preposition Lesson 22 (floors, ends, corners) | 2026-12-09 | 5 (dentist ___ the 7th floor; Christmas tree ___ the corner next to the TV; in vs. on the corner of my street; ___ the end of the corridor, ___ your left; German 'first floor' → which Taiwanese lift button) | Awaiting answers |
 
 ## Graded results
 

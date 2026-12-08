@@ -7,7 +7,7 @@ to the learner.
 
 ## Curriculum position
 
-- Current stage: **Stage 4 — Commonly confused prepositions** (Stage 1 = Lessons 1–6, Stage 2 = Lessons 7–9, Stage 3 = Lessons 10–12)
+- Current stage: **Stage 5 — Practical applications** (from Lesson 22; Stage 1 = Lessons 1–6, Stage 2 = Lessons 7–9, Stage 3 = Lessons 10–12, Stage 4 = Lessons 13–21)
 - Lesson 7 (`in / on / at` for time) given 2026-11-24 with Cumulative Assessment 1 (Lessons 1–7, 7 questions); unanswered.
 - Lesson 8 (`for / since / during / while`) given 2026-11-25; quiz unanswered.
 - Lesson 9 (`by / until / before / after`) given 2026-11-26 with Review 3 (Lessons 7–9, 5 questions); unanswered.
@@ -23,7 +23,8 @@ to the learner.
 - Lesson 19 (`to / at / in` with destinations: go to / get to vs. arrive at (point) / arrive in (city, country), never arrive to; no preposition with home / here / there / downtown / abroad; at home for location) given 2026-12-06; quiz unanswered.
 - Lesson 20 (`in / on` with vehicles: on the bus/train/MRT/plane vs. in a car/taxi; get on/off vs. get in/out of; at the stop; take the MRT; on foot) given 2026-12-07; quiz unanswered.
 - Lesson 21 (activities and states: at work / at school / at a party (point with a role) vs. in a meeting / in class / in hospital (inside a session) vs. on holiday / on vacation / on leave / on a trip / on the phone / on a call (on a track/programme)) given 2026-12-08 with Review 7 (Lessons 19–21, 5 questions) and Cumulative Assessment 3 (Lessons 15–21, 8 questions); all unanswered.
-- Next lesson planned: Lesson 22 (Stage 5 practical — e.g. describing an itinerary or a location in a building: on the 3rd floor, at the end of the corridor, in the corner vs. on the corner; adjust once answers arrive). Next review after Lesson 24 (Lessons 22–24); next cumulative assessment after Lesson 28.
+- Lesson 22 (locating things in buildings and streets: on the 3rd floor / on the left; at the end of / at the top of / at the front desk; in the corner (room) vs. on the corner (street) vs. at the corner (turning/meeting point); UK/US/Taiwan/German floor numbering) given 2026-12-09; quiz unanswered. Stage 5 started (no answers received, so pace kept by plan).
+- Next lesson planned: Lesson 23 (Stage 5 — e.g. giving directions / describing a route: turn left at, go past, it's opposite, take the second right; adjust once answers arrive). Next review after Lesson 24 (Lessons 22–24); next cumulative assessment after Lesson 28.
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -57,6 +58,7 @@ to the learner.
 | 19 | 2026-12-06 | to / at / in with destinations (go to, get to, arrive at, arrive in, no preposition before home/here/there/downtown/abroad) | arrow-and-dot model: to = the arrow while travelling, at = the arrow stops at a point (station, airport, building, event), in = it enters an area (city, country); arrive never takes to, reach takes no preposition (L16); home as adverb → go/get/arrive home, but at home = location; to my parents' home allowed with modifier; same place at vs. in by viewpoint (Taipei Main Station vs. Taipei); mistakes: arrived to Taipei, went to home, reached to the hotel; mnemonic 路上用 to,點停 at、圈停 in;回家不用 to,在家才用 at | briefings/2026-12-06.html |
 | 20 | 2026-12-07 | in / on with vehicles; get on/off vs. get in/out of; at the stop; on foot | stand-up-and-walk test: bus/train/MRT/plane/ship → on (platform you step onto), car/taxi/small boat → in (container you climb into), bike/scooter/horse → on (sit on top), stop/station → at (point); get on/off vs. get in/out of; take = 坐 (take the MRT); in the train possible when stressing the inside space; in the bus regional (Indian English); on foot not by foot; mistakes: on the taxi, get down the bus, sit MRT; mnemonic 站得起來走得動 → on;彎腰鑽進去 → in;等車的那個點 → at | briefings/2026-12-07.html |
 | 21 | 2026-12-08 | activities and states: at work / in a meeting / on holiday | point, room, track: at = a point on the daily map with a role (at work/school/home/a party/lunch; at school = as a pupil vs. in the school = inside the building), in = inside a session with start/end (in a meeting/class/an interview/bed/hospital UK, in the hospital US), on = riding a programme for a while (on holiday UK / on vacation US, on leave/duty/a break/strike/a diet/a trip/a business trip/a hike, on the phone/a call; in a call also heard); see you at the meeting vs. she's in a meeting; mistakes: in work, in/at vacation (Spanish en vacaciones), in the phone / by phone now; mnemonic 上班上學釘個點 at;開會上課關進房 in;度假休假出差講電話,搭上列車用 on | briefings/2026-12-08.html |
+| 22 | 2026-12-09 | locations in buildings and streets: floors, sides, ends, corners | level, point, inside space: on = floor/level and side (on the 3rd floor, on the ground floor, on the left/right), at = point on a route (at the end of the corridor, at the top/bottom of the stairs, at the entrance, at the front desk), in = inside a space (in the corner of the room, in the middle of, in the basement, in the lobby); corner: in (room, inside angle) vs. on (street, outside angle) vs. at (turning/meeting point); in the end (finally) vs. at the end of; floor numbering UK ground/first vs. US first = Taiwan 1F vs. German Erdgeschoss/1. Stock; mistakes: in the third floor, in the corner of the street, in the end of the corridor; mnemonic 樓層站上去用 on,走到盡頭停在 at;縮進牆角躲 in,站在街角等 on | briefings/2026-12-09.html |
 
 ## Mastery status
 
@@ -84,3 +86,4 @@ to the learner.
 | to / at / in with destinations | Taught, not yet assessed | Quiz pending |
 | in / on with vehicles; get on/off vs. in/out of | Taught, not yet assessed | Quiz pending |
 | activities and states (at work / in a meeting / on holiday) | Taught, not yet assessed | Quiz + Review 7 + Cumulative Assessment 3 pending |
+| locations in buildings and streets (floors, ends, corners) | Taught, not yet assessed | Quiz pending |
