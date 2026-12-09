@@ -39,6 +39,7 @@ concept as mastered without graded answers.
 | Review 7 (Lessons 19–21) | 2026-12-08 | 5 (arrived ___ Taoyuan Airport / got ___ Taipei; go ___ home; umbrella ___ the MRT / phone ___ the taxi; ___ work / ___ a call; correct 'in vacation … arrived to Osaka by the train') | Awaiting answers |
 | Cumulative Assessment 3 (Lessons 15–21) | 2026-12-08 | 8 (photo of / book about; discussed Ø; good at / interested in; reason for / solution to; arrives in Kaohsiung; get off the bus / get in(to) a taxi; on leave / at home with; free writing with ≥4 prepositions) | Awaiting answers |
 | Preposition Lesson 22 (floors, ends, corners) | 2026-12-09 | 5 (dentist ___ the 7th floor; Christmas tree ___ the corner next to the TV; in vs. on the corner of my street; ___ the end of the corridor, ___ your left; German 'first floor' → which Taiwanese lift button) | Awaiting answers |
+| Preposition Lesson 23 (giving directions) | 2026-12-10 | 5 (turn right ___ the second traffic lights; cross the bridge vs. cross across/on; go ___ the hospital … ___ your left; meaning of 'turn left after the bank'; translate 沿著這條路走,看到全家就右轉,郵局在你左手邊) | Awaiting answers |
 
 ## Graded results
 
