@@ -43,6 +43,7 @@ concept as mastered without graded answers.
 | Preposition Lesson 24 (in/within/ago/later) | 2026-12-11 | 5 (train leaves ___ five minutes: after/in/within; before three months vs. three months ago vs. three months before; thirty minutes ___ (later); deposit within a week — can you pay Wednesday? explain; translate 我十分鐘後到,如果半小時內沒到,你就先點餐) | Awaiting answers |
 | Review 8 (Lessons 22–24) | 2026-12-11 | 5 (on the fourth floor / at the end of the corridor; correct 'Turn left in the traffic light … in your right'; on the corner of my street / in the corner of my living room; taxi arrives ___ three minutes: in; two-sentence directions with turn at / go past / on your left + in / within) | Awaiting answers |
 | Preposition Lesson 25 (from/to/via/on the way) | 2026-12-12 | 5 (bus goes ___ Taipei ___ Keelung; on the way home vs. on the way to home vs. in the way home; flight to Frankfurt ___ Bangkok; explain stopped in Taichung vs. went to Tainan via Taichung; translate 我去球場的路上會在便利商店停一下買水) | Awaiting answers |
+| Preposition Lesson 26 (go + -ing / go for a / go on a / go to) | 2026-12-14 | 5 (going ___ camping ___ Taitung (Ø / in); go ___ a run: for; planned group event = went on a hike to Xueshan with a guide; correct "went to swimming to Kenting"; explain went swimming vs. went to the beach) | Awaiting answers |
 
 ## Graded results
 
