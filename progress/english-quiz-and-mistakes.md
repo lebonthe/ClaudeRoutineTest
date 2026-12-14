@@ -44,6 +44,8 @@ concept as mastered without graded answers.
 | Review 8 (Lessons 22–24) | 2026-12-11 | 5 (on the fourth floor / at the end of the corridor; correct 'Turn left in the traffic light … in your right'; on the corner of my street / in the corner of my living room; taxi arrives ___ three minutes: in; two-sentence directions with turn at / go past / on your left + in / within) | Awaiting answers |
 | Preposition Lesson 25 (from/to/via/on the way) | 2026-12-12 | 5 (bus goes ___ Taipei ___ Keelung; on the way home vs. on the way to home vs. in the way home; flight to Frankfurt ___ Bangkok; explain stopped in Taichung vs. went to Tainan via Taichung; translate 我去球場的路上會在便利商店停一下買水) | Awaiting answers |
 | Preposition Lesson 26 (go + -ing / go for a / go on a / go to) | 2026-12-14 | 5 (going ___ camping ___ Taitung (Ø / in); go ___ a run: for; planned group event = went on a hike to Xueshan with a guide; correct "went to swimming to Kenting"; explain went swimming vs. went to the beach) | Awaiting answers |
+| Preposition Lesson 27 (work at / for / in / on / with / as) | 2026-12-15 | 5 (in the finance department / on the year-end budget; employer = work for a Japanese company; correct "works in Chunghwa Telecom for twenty years" (at/for + has worked); works with several clients, mostly in Germany; explain work for an architect vs. work as an architect) | Awaiting answers |
+| Review 9 (Lessons 25–27) | 2026-12-15 | 5 (flew from Taipei to Frankfurt via Dubai, on the way home; stop at a convenience store; correct "went to cycling"; go for a walk; works as a nurse at a hospital in Kaohsiung) | Awaiting answers |
 
 ## Graded results
 

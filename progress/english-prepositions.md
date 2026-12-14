@@ -28,7 +28,8 @@ to the learner.
 - Lesson 24 (counting time from now: in / within / ago / later / after + period) given 2026-12-11 with Review 8 (Lessons 22–24, 5 questions); unanswered.
 - Lesson 25 (describing a route: from / to / via / on the way / stop at, stop in) given 2026-12-12; quiz unanswered.
 - Lesson 26 (activities with go: go + -ing with no preposition (go hiking/swimming/shopping) + place with in/at/on, go for a + noun (one casual round: walk/run/swim/drink), go on a + noun (planned trip/event: hike/trip/tour/date/holiday), go to + destination) given 2026-12-14; quiz unanswered. (No briefing on 2026-12-13 — missed run.)
-- Next lesson planned: Lesson 27 (Stage 5 — e.g. workplace phrases or describing plans; adjust once answers arrive) with Review 9 (Lessons 25–27); next cumulative assessment (Cumulative Assessment 4, Lessons 22–28) after Lesson 28.
+- Lesson 27 (working life: work at (workplace) / for (employer) / in (field, department, city) / on (project) / with (people, tools) / as (role); at vs. for both fine with a company name) given 2026-12-15 with Review 9 (Lessons 25–27, 5 questions); all unanswered.
+- Next lesson planned: Lesson 28 (Stage 5 — e.g. describing plans and schedules or travel/transport situations; adjust once answers arrive) followed by Cumulative Assessment 4 (Lessons 22–28). Next review: Review 10 after Lesson 30.
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -36,6 +37,7 @@ to the learner.
 - Review 5 (Lessons 13–15) given 2026-12-02; unanswered.
 - Review 6 (Lessons 16–18) given 2026-12-05; unanswered.
 - Review 7 (Lessons 19–21) and Cumulative Assessment 3 (Lessons 15–21) given 2026-12-08; unanswered. Next review: after Lesson 24 (Lessons 22–24). Next cumulative assessment: after Lesson 28.
+- Review 8 (Lessons 22–24) given 2026-12-11; unanswered. Review 9 (Lessons 25–27) given 2026-12-15; unanswered. Next cumulative assessment: Cumulative Assessment 4 after Lesson 28.
 
 ## Completed lessons
 
@@ -67,6 +69,7 @@ to the learner.
 | 24 | 2026-12-11 | counting time from now in plans: in / within / ago / later / after + period | timeline with NOW dot: in + period = jump forward to the end point (leaves in ten minutes = 10分鐘後), within = box from now to the end (reply within three days = 三天內), period + ago = jump back (never before two years), period + later / after + period = count from another moment in a story; in three days can also mean duration (cycled around Taiwan in ten days); in the next three days ≈ within; before/after + event; within for space (within a few streets); mistakes: arrive after 20 minutes → in 20 minutes, before two years → two years ago, send it in three days (deadline) → within three days / by Friday; mnemonic 從現在,往前跳用 in,回頭看用 ago;框框裡是 within;講故事用 later; Review 8 (Lessons 22–24) included | briefings/2026-12-11.html |
 | 25 | 2026-12-12 | describing a route: from / to / via / on the way (to/home) / stop at / stop in | line on a map: from = start, to = end, via = a point the route goes through (connection, no visit implied), on the way = anywhere along the moving line (on the way home/here/there without to), stop in + town / stop at + point; via vs. stopped in vs. passed; on the way vs. in the way; by the way ≠ 順路; mistakes: on the way to home, stop on Taichung, passed by Frankfurt to Berlin | briefings/2026-12-12.html |
 | 26 | 2026-12-14 | activities with go: go hiking / go for a hike / go on a hike / go to the mountains | four doors after go: -ing = type of activity (no preposition; place added with in/at/on: go swimming in the sea, go shopping in Ximending), for a = one casual round, on a = planned trip/event (cf. L21 on a trip), to = destination (L19); mistakes: go to hiking, go shopping to the night market, go to a walk; mnemonic "Doing? -ing. One round? for. A plan? on. A place? to." | briefings/2026-12-14.html |
+| 27 | 2026-12-15 | working life: work at / for / in / on / with / as | five name-card questions: where (at the workplace) / who pays (for the employer) / which field (in marketing, in tech, in Hsinchu) / what task (on a project) / with whom or what (with clients, with Flutter) + as = role; at vs. for both natural with a company (place vs. employment relationship; contractor: work for an agency but at TSMC); in + building type (in a hospital) vs. not with a company name; mistakes: I work in TSMC, working at a new project, I work for an engineer (= my boss is an engineer); mnemonic "AT the place, FOR the boss, IN the field, ON the task, WITH the team, AS the role." | briefings/2026-12-15.html |
 
 ## Mastery status
 
@@ -99,3 +102,4 @@ to the learner.
 | counting time from now (in / within / ago / later) | Taught, not yet assessed | Quiz + Review 8 pending |
 | describing a route (from / to / via / on the way / stop at, in) | Taught, not yet assessed | Quiz pending |
 | activities with go (go + -ing / go for a / go on a / go to) | Taught, not yet assessed | Quiz pending |
+| working life: work at / for / in / on / with / as | Taught, not yet assessed | Quiz + Review 9 pending |
