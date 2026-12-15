@@ -29,7 +29,8 @@ to the learner.
 - Lesson 25 (describing a route: from / to / via / on the way / stop at, stop in) given 2026-12-12; quiz unanswered.
 - Lesson 26 (activities with go: go + -ing with no preposition (go hiking/swimming/shopping) + place with in/at/on, go for a + noun (one casual round: walk/run/swim/drink), go on a + noun (planned trip/event: hike/trip/tour/date/holiday), go to + destination) given 2026-12-14; quiz unanswered. (No briefing on 2026-12-13 — missed run.)
 - Lesson 27 (working life: work at (workplace) / for (employer) / in (field, department, city) / on (project) / with (people, tools) / as (role); at vs. for both fine with a company name) given 2026-12-15 with Review 9 (Lessons 25–27, 5 questions); all unanswered.
-- Next lesson planned: Lesson 28 (Stage 5 — e.g. describing plans and schedules or travel/transport situations; adjust once answers arrive) followed by Cumulative Assessment 4 (Lessons 22–28). Next review: Review 10 after Lesson 30.
+- Lesson 28 (staying somewhere: stay at (named accommodation, point) / stay in (city, area, room) / stay with (person) / stay at someone's; check in (no object) / check into + hotel / check out (of); book a room at / in / for) given 2026-12-16 with Cumulative Assessment 4 (Lessons 22–28, 8 questions); all unanswered.
+- Next lesson planned: Lesson 29 (Stage 5 — e.g. plans and schedules: on Monday / at the weekend / by Friday in itineraries, or shopping and services; adjust once answers arrive). Next review: Review 10 after Lesson 30. Next cumulative assessment: Cumulative Assessment 5 after Lesson 35.
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -37,7 +38,7 @@ to the learner.
 - Review 5 (Lessons 13–15) given 2026-12-02; unanswered.
 - Review 6 (Lessons 16–18) given 2026-12-05; unanswered.
 - Review 7 (Lessons 19–21) and Cumulative Assessment 3 (Lessons 15–21) given 2026-12-08; unanswered. Next review: after Lesson 24 (Lessons 22–24). Next cumulative assessment: after Lesson 28.
-- Review 8 (Lessons 22–24) given 2026-12-11; unanswered. Review 9 (Lessons 25–27) given 2026-12-15; unanswered. Next cumulative assessment: Cumulative Assessment 4 after Lesson 28.
+- Review 8 (Lessons 22–24) given 2026-12-11; unanswered. Review 9 (Lessons 25–27) given 2026-12-15; unanswered. Cumulative Assessment 4 (Lessons 22–28) given 2026-12-16; unanswered. Next cumulative assessment: Cumulative Assessment 5 after Lesson 35.
 
 ## Completed lessons
 
@@ -70,6 +71,7 @@ to the learner.
 | 25 | 2026-12-12 | describing a route: from / to / via / on the way (to/home) / stop at / stop in | line on a map: from = start, to = end, via = a point the route goes through (connection, no visit implied), on the way = anywhere along the moving line (on the way home/here/there without to), stop in + town / stop at + point; via vs. stopped in vs. passed; on the way vs. in the way; by the way ≠ 順路; mistakes: on the way to home, stop on Taichung, passed by Frankfurt to Berlin | briefings/2026-12-12.html |
 | 26 | 2026-12-14 | activities with go: go hiking / go for a hike / go on a hike / go to the mountains | four doors after go: -ing = type of activity (no preposition; place added with in/at/on: go swimming in the sea, go shopping in Ximending), for a = one casual round, on a = planned trip/event (cf. L21 on a trip), to = destination (L19); mistakes: go to hiking, go shopping to the night market, go to a walk; mnemonic "Doing? -ing. One round? for. A plan? on. A place? to." | briefings/2026-12-14.html |
 | 27 | 2026-12-15 | working life: work at / for / in / on / with / as | five name-card questions: where (at the workplace) / who pays (for the employer) / which field (in marketing, in tech, in Hsinchu) / what task (on a project) / with whom or what (with clients, with Flutter) + as = role; at vs. for both natural with a company (place vs. employment relationship; contractor: work for an agency but at TSMC); in + building type (in a hospital) vs. not with a company name; mistakes: I work in TSMC, working at a new project, I work for an engineer (= my boss is an engineer); mnemonic "AT the place, FOR the boss, IN the field, ON the task, WITH the team, AS the role." | briefings/2026-12-15.html |
+| 28 | 2026-12-16 | staying somewhere: stay at / in / with; check in / check into / check out (of) | what is X?: named accommodation = point → stay at (the Grand Hotel, a minsu), city/area/room = container → stay in (Taitung, a family room), person → stay with (my aunt) or at my aunt's; check in has no object (check in at the front desk), check into + hotel (Lesson 11 into), check out of + hotel; stay at vs. in a hotel (default vs. inside/type); mistakes: stayed in my friend / lived in my uncle, checked in the hotel, stay at Taitung; translation trap 住在朋友家 → stay with / at a friend's, not live in; mnemonic "AT the hotel, IN the town, WITH the people — INTO the lobby, OUT OF the room"; Cumulative Assessment 4 (Lessons 22–28) included | briefings/2026-12-16.html |
 
 ## Mastery status
 
@@ -103,3 +105,4 @@ to the learner.
 | describing a route (from / to / via / on the way / stop at, in) | Taught, not yet assessed | Quiz pending |
 | activities with go (go + -ing / go for a / go on a / go to) | Taught, not yet assessed | Quiz pending |
 | working life: work at / for / in / on / with / as | Taught, not yet assessed | Quiz + Review 9 pending |
+| staying somewhere: stay at / in / with; check in / into / out of | Taught, not yet assessed | Quiz + Cumulative Assessment 4 pending |
