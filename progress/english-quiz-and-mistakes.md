@@ -53,6 +53,8 @@ concept as mastered without graded answers.
 | Review 10 (Lessons 28–30) | 2026-12-18 | 5 (staying with my cousin in Tainan, checking into a hotel in Kenting; correct "bought these shoes with NT$1,500 because they were for sale" (for NT$1,500, on sale); out of stock / in stock at the Xinyi store; hotel-booking sentence with for two nights / under / check in on; for sale vs. on sale) | Awaiting answers |
 | Preposition Lesson 31 (phone, e-mail and messages) | 2026-12-19 | 5 (send the file ___ e-mail: by; I'm on the MRT / at the station; correct 'called to the hotel … details are on the e-mail' (called the hotel, in the e-mail); explain discussed it on the phone vs sorted it out over the phone; posted ___ the team group ___ LINE, replied ___ him: in / on / to) | Awaiting answers |
 | Preposition Lesson 32 (films, TV and the news) | 2026-12-20 | 5 (favourite scene ___ the film: in; still showing ___ the cinema / already ___ Netflix: at / on; correct 'watched the Golden Horse Awards in TV … on the news paper' (on TV, in the newspaper); explain on the news vs in the news; sings ___ stage / acted ___ a film: on / in) | Awaiting answers |
+| Preposition Lesson 33 (holidays and special days) | 2026-12-21 | 5 (dumplings ___ Lunar New Year: at; flight ___ New Year's Eve: on; staying in Taipei ___ the holidays — the whole two weeks: over; get your parents ___ Christmas: for; talk about the project ___ the new year: in + explain) | Awaiting answers |
+| Review 11 (Lessons 31–33) | 2026-12-21 | 5 (send the address ___ LINE: on; call me vs call to me; shown live ___ TV: on; ___ the news all week: in vs on; ___ the 31st the MRT runs all night: on) | Awaiting answers |
 
 ## Graded results
 
