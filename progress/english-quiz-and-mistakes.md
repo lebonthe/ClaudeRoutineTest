@@ -55,6 +55,7 @@ concept as mastered without graded answers.
 | Preposition Lesson 32 (films, TV and the news) | 2026-12-20 | 5 (favourite scene ___ the film: in; still showing ___ the cinema / already ___ Netflix: at / on; correct 'watched the Golden Horse Awards in TV … on the news paper' (on TV, in the newspaper); explain on the news vs in the news; sings ___ stage / acted ___ a film: on / in) | Awaiting answers |
 | Preposition Lesson 33 (holidays and special days) | 2026-12-21 | 5 (dumplings ___ Lunar New Year: at; flight ___ New Year's Eve: on; staying in Taipei ___ the holidays — the whole two weeks: over; get your parents ___ Christmas: for; talk about the project ___ the new year: in + explain) | Awaiting answers |
 | Review 11 (Lessons 31–33) | 2026-12-21 | 5 (send the address ___ LINE: on; call me vs call to me; shown live ___ TV: on; ___ the news all week: in vs on; ___ the 31st the MRT runs all night: on) | Awaiting answers |
+| Preposition Lesson 34 (food and materials) | 2026-12-22 | 5 (soy sauce made ___ soybeans: from; steps made ___ stone: of; buns filled ___ red bean paste: with; 這是我媽媽做的: made by; curry made ___ coconut milk: with + explain) | Awaiting answers |
 
 ## Graded results
 
