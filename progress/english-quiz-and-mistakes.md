@@ -56,6 +56,8 @@ concept as mastered without graded answers.
 | Preposition Lesson 33 (holidays and special days) | 2026-12-21 | 5 (dumplings ___ Lunar New Year: at; flight ___ New Year's Eve: on; staying in Taipei ___ the holidays — the whole two weeks: over; get your parents ___ Christmas: for; talk about the project ___ the new year: in + explain) | Awaiting answers |
 | Review 11 (Lessons 31–33) | 2026-12-21 | 5 (send the address ___ LINE: on; call me vs call to me; shown live ___ TV: on; ___ the news all week: in vs on; ___ the 31st the MRT runs all night: on) | Awaiting answers |
 | Preposition Lesson 34 (food and materials) | 2026-12-22 | 5 (soy sauce made ___ soybeans: from; steps made ___ stone: of; buns filled ___ red bean paste: with; 這是我媽媽做的: made by; curry made ___ coconut milk: with + explain) | Awaiting answers |
+| Preposition Lesson 35 (itineraries and schedules) | 2026-12-23 | 5 (open ___ nine ___ five: from / until; at the platform ___ 7:50: by; still ___ time for the first song: in; correct "In the second day we got to the lake on time to rent a boat" (On, in time); explain stay until Sunday vs leave by Sunday) | Awaiting answers |
+| Cumulative Assessment 5 (Lessons 29–35) | 2026-12-23 | 8 (boots ___ sale / ___ half price: on / for (or at); appointment with Dr Lin on Thursday at 3:30; correct "call to you … in LINE"; on the news vs in the news; ___ Lunar New Year / ___ the second day: at / on; made from old newspapers; behind schedule / in time; free writing: two-day trip with ≥5 listed phrases) | Awaiting answers |
 
 ## Graded results
 
