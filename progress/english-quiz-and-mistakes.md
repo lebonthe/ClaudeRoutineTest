@@ -58,6 +58,8 @@ concept as mastered without graded answers.
 | Preposition Lesson 34 (food and materials) | 2026-12-22 | 5 (soy sauce made ___ soybeans: from; steps made ___ stone: of; buns filled ___ red bean paste: with; 這是我媽媽做的: made by; curry made ___ coconut milk: with + explain) | Awaiting answers |
 | Preposition Lesson 35 (itineraries and schedules) | 2026-12-23 | 5 (open ___ nine ___ five: from / until; at the platform ___ 7:50: by; still ___ time for the first song: in; correct "In the second day we got to the lake on time to rent a boat" (On, in time); explain stay until Sunday vs leave by Sunday) | Awaiting answers |
 | Cumulative Assessment 5 (Lessons 29–35) | 2026-12-23 | 8 (boots ___ sale / ___ half price: on / for (or at); appointment with Dr Lin on Thursday at 3:30; correct "call to you … in LINE"; on the news vs in the news; ___ Lunar New Year / ___ the second day: at / on; made from old newspapers; behind schedule / in time; free writing: two-day trip with ≥5 listed phrases) | Awaiting answers |
+| Preposition Lesson 36 (reactions: with / about / by, at / for) | 2026-12-24 | 5 (happy ___ you both: for; pleased ___ the second half: with; angry ___ us ___ the dog: with / about; correct "surprised to the price" (by / at); explain happy with vs. happy about my job) | Awaiting answers |
+| Review 12 (Lessons 34–36) | 2026-12-24 | 5 (filled with / made from; correct "made by wool" (of); there by 8:45 to be on time / in time; disappointed in you + strength; three sentences about a present) | Awaiting answers |
 
 ## Graded results
 

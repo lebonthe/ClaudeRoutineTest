@@ -37,7 +37,8 @@ to the learner.
 - Lesson 33 (holidays and special days: at Christmas / at Lunar New Year (festival = point), on Christmas Day / on New Year's Eve (one day), over the holidays (whole break) vs during (some time inside), for Christmas / for Lunar New Year (occasion), in the new year) given 2026-12-21 with Review 11 (Lessons 31–33, 5 questions); all unanswered.
 - Lesson 34 (food and materials: made of (still recognisable) / made from (transformed) / made with (one ingredient) / filled with / in soup; made by = maker only) given 2026-12-22; quiz unanswered.
 - Lesson 35 (itineraries and schedules: from … until / to, by, on time vs in time (for / to), ahead of / behind schedule, on the first day) given 2026-12-23 with Cumulative Assessment 5 (Lessons 29–35, 8 questions); all unanswered.
-- Next lesson planned: Lesson 36 (Stage 5 — e.g. describing travel experiences or feelings and opinions; adjust once answers arrive), to be given with Review 12 (Lessons 34–36). Next cumulative assessment: Cumulative Assessment 6 after Lesson 42 (Lessons 36–42).
+- Lesson 36 (reacting to people and things: happy with / about / for, surprised by / at, angry with someone about something, satisfied with, disappointed with (thing) / in (person)) given 2026-12-24 with Review 12 (Lessons 34–36, 5 questions); all unanswered.
+- Next lesson planned: Lesson 37 (Stage 5 — e.g. giving opinions and agreeing: agree with / on / to, in my opinion; adjust once answers arrive). Next review: Review 13 after Lesson 39 (Lessons 37–39). Next cumulative assessment: Cumulative Assessment 6 after Lesson 42 (Lessons 36–42).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -86,6 +87,7 @@ to the learner.
 | 33 | 2026-12-21 | holidays and special days: at Christmas / at New Year / at Lunar New Year; on Christmas Day / on New Year's Eve / on Dec 31st / on the morning of Jan 1st; over the holidays / over Christmas; during the holidays; for Christmas / for Lunar New Year; at midnight; in the new year | 'festival is a dot (at), a day is a calendar box (on), a break is a bridge you walk over (over), a gift has a label (for)'; mistakes in Christmas, at New Year's Eve, go back home in Lunar New Year (→ for); British 'in the holidays' accepted; with Review 11 (L31–33); next Lesson 34, Cumulative Assessment 5 after L35 | briefings/2026-12-21.html |
 | 34 | 2026-12-22 | food and materials: made of / made from / made with / filled with / in + liquid | 'can you still recognise the material?' of = yes (bowl, wood), from = no, transformed (tofu, soybeans), with = one ingredient of several; in soup = surrounded by liquid; noted that native speakers mix of/from in speech; mistakes made by soybeans, full with, noodles with soup; no review due; next Lesson 35 + Cumulative Assessment 5 | briefings/2026-12-22.html |
 | 35 | 2026-12-23 | itineraries and schedules: from … until / to, by, on time, in time (for / to), ahead of / behind schedule, on the first day | 'the plan is a line with dots': stretch (from–until), wall (by), dot (on time), closing door (in time), position relative to plan (ahead of / behind); extends L7 and L9; mistakes on time to see, finish until Friday, in the first day; with Cumulative Assessment 5 (L29–35); next Lesson 36 + Review 12 | briefings/2026-12-23.html |
+| 36 | 2026-12-24 | reactions: happy with / about / for, surprised by / at, angry with … about, satisfied with, disappointed with / in | 'a feeling is a torch': with = thing or person facing you, about = whole situation, by/at = what hit you, for = someone else's side; extends L15 and L17; mistakes angry to me, satisfied about, happy to you; with Review 12 (L34–36) | briefings/2026-12-24.html |
 
 ## Mastery status
 
@@ -127,3 +129,4 @@ to the learner.
 | holidays and special days: at Christmas / on New Year's Eve / over the holidays / for Lunar New Year | Taught, not yet assessed | Quiz + Review 11 pending |
 | food and materials: made of / from / with, filled with, in soup | Taught, not yet assessed | Quiz pending |
 | itineraries and schedules: from–until / by / on time vs in time / ahead of, behind schedule | Taught, not yet assessed | Quiz + Cumulative Assessment 5 pending |
+| reactions: happy with / about / for, surprised by, angry with … about | Taught, not yet assessed | Quiz + Review 12 pending |
