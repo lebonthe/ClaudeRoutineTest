@@ -43,6 +43,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 34 | 2026-12-22 | Winter solstice (冬至) and tangyuan: Lena sees a queue at a dessert shop; round rice balls in sweet soup, small plain vs. large filled (sesame, peanut); round shape and 湯圓/團圓 sound link; 'eat them and turn a year older'; not a day off, bowls on the altar for ancestors; Hakka savoury tangyuan; Lena's grandmother's potato dumplings with fried bread | 'glutinous rice contains gluten' (glutinous = sticky) | of (made of), from (made from flour), with (filled with, made with), in (sweet soup, savoury soup, the morning) | briefings/2026-12-22.html |
 | 35 | 2026-12-23 | A weekend on Alishan: an area, not one mountain; forest railway from Chiayi (30 m) to Alishan (2,216 m), built for logging under Japanese rule; Harz railway comparison; 2009 typhoon, full line reopened 6 July 2024; sunrise train and sea of clouds, or fog; Tsou people, cafés and guesthouses | 'Mount Ali is one peak you climb' | on (the first day, time), by (the time it leaves), in time for (the sunrise), from … until (six, seven), behind (schedule) | briefings/2026-12-23.html |
 | 36 | 2026-12-24 | The art of giving a present: Lena brings a desk clock to the office gift exchange on 24 December; 送鐘/送終, 傘/散, one-dollar coin trick vs. the German knife-and-coin custom; politely refusing first, unwrapping later vs. German presents opened together on the 24th; food as a safe present | 'She didn't open it, so she didn't like it' | happy with, surprised by, angry with, serious about, disappointed with, happy for | briefings/2026-12-24.html |
+| 37 | 2026-12-25 | Pets, pet strollers and 毛小孩: Lena mistakes dogs in strollers for babies in a Taipei park on the 25 December holiday; 107,812 births vs. 251,926 dogs and cats registered in 2025 (cat registration compulsory since Jan 2025); MRT carrier/stroller size rules; German dog tickets and dog tax | 'Taiwanese people prefer dogs to children' | in (my opinion), agree with, agree on, agree to | briefings/2026-12-25.html |
 
 ## Vocabulary and expressions introduced
 
@@ -84,6 +85,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-22 | winter solstice; chewy; filling; savoury (savory); ancestors | "Good to know."; "Not really."; "They'd get along." (also "It sounds like that, but …", "once you've eaten them", "Honestly, I like that one better.") | 吃了湯圓就多一歲 → "You turn a year older once you've eaten tangyuan" (not "add one year old") |
 | 2026-12-23 | timber; landslide; a sea of clouds; narrow-gauge railway; guesthouse | "Funny thing — …"; "I have trust issues with trains."; "If you're lucky, …" (also "So what would the plan be?", "How early are we talking?") | 我們來得及看日出 → "We'll be in time for the sunrise" (not "on time to see", not "catch up the sunrise") |
 | 2026-12-24 | gift exchange / Secret Santa; superstitious; coin; unwrap; greedy | "You're kidding."; "You shouldn't have!"; "Problem solved." (also Don't take it personally; It's the thought that counts) | 我收到這個禮物很開心 → "I'm really happy with this present" / "I was so happy to get this" (not "happy to this gift") |
+| 2026-12-25 | pram / stroller; birth rate; carrier; register; practical | "Look again, though."; "That sounds familiar."; "I don't really agree with that." (also I thought so too, and then …; The numbers are true, but …) | 比起小孩,他們更喜歡狗 → "They like dogs more than children" / "They prefer dogs to children" (not "more like dogs") |
 
 ## Speaking practice
 
@@ -125,6 +127,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-22 | (1) Does your family do anything for the winter solstice? What did you eat this year? (2) Sweet or savoury tangyuan; what are your favourite ones made with / filled with? (3) What other food in Taiwan has a special meaning, and when do people eat it? | Awaiting answers | — |
 | 2026-12-23 | (1) Have you ever got up in the dark to see a sunrise? Was it worth it? (2) Two days, no car: where should Lena go, and what's the plan? (on the first day / by / from … until) (3) Do people in Taiwan plan every hour of a trip? (3–4 sentences) | Awaiting answers | — |
 | 2026-12-24 | (1) Which presents should I never give in Taiwan, and why? (2) What's the best present you've ever got? Why were you so happy with it? (3) "If you don't open my present, I think you don't like it" — explain the Taiwanese habit in 3–4 sentences. | Awaiting answers | — |
+| 2026-12-25 | (1) Is it strange to push a dog in a stroller? Why, or why not? (in my opinion) (2) "Taiwanese people prefer pets to children." Do you agree with her? (3–4 sentences) (3) Is there something your family can never agree on? | Awaiting answers | — |
 
 ## Current estimated proficiency
 

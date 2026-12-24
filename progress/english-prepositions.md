@@ -38,7 +38,8 @@ to the learner.
 - Lesson 34 (food and materials: made of (still recognisable) / made from (transformed) / made with (one ingredient) / filled with / in soup; made by = maker only) given 2026-12-22; quiz unanswered.
 - Lesson 35 (itineraries and schedules: from … until / to, by, on time vs in time (for / to), ahead of / behind schedule, on the first day) given 2026-12-23 with Cumulative Assessment 5 (Lessons 29–35, 8 questions); all unanswered.
 - Lesson 36 (reacting to people and things: happy with / about / for, surprised by / at, angry with someone about something, satisfied with, disappointed with (thing) / in (person)) given 2026-12-24 with Review 12 (Lessons 34–36, 5 questions); all unanswered.
-- Next lesson planned: Lesson 37 (Stage 5 — e.g. giving opinions and agreeing: agree with / on / to, in my opinion; adjust once answers arrive). Next review: Review 13 after Lesson 39 (Lessons 37–39). Next cumulative assessment: Cumulative Assessment 6 after Lesson 42 (Lessons 36–42).
+- Lesson 37 (agreeing and opinions: agree with (view) / on (shared decision) / to (say yes, + verb) / about (topic), in my opinion) given 2026-12-25; quiz unanswered.
+- Next lesson planned: Lesson 38 (Stage 5 — e.g. asking for and offering help: help with, ask for, thank for; adjust once answers arrive). Next review: Review 13 after Lesson 39 (Lessons 37–39). Next cumulative assessment: Cumulative Assessment 6 after Lesson 42 (Lessons 36–42).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -88,6 +89,7 @@ to the learner.
 | 34 | 2026-12-22 | food and materials: made of / made from / made with / filled with / in + liquid | 'can you still recognise the material?' of = yes (bowl, wood), from = no, transformed (tofu, soybeans), with = one ingredient of several; in soup = surrounded by liquid; noted that native speakers mix of/from in speech; mistakes made by soybeans, full with, noodles with soup; no review due; next Lesson 35 + Cumulative Assessment 5 | briefings/2026-12-22.html |
 | 35 | 2026-12-23 | itineraries and schedules: from … until / to, by, on time, in time (for / to), ahead of / behind schedule, on the first day | 'the plan is a line with dots': stretch (from–until), wall (by), dot (on time), closing door (in time), position relative to plan (ahead of / behind); extends L7 and L9; mistakes on time to see, finish until Friday, in the first day; with Cumulative Assessment 5 (L29–35); next Lesson 36 + Review 12 | briefings/2026-12-23.html |
 | 36 | 2026-12-24 | reactions: happy with / about / for, surprised by / at, angry with … about, satisfied with, disappointed with / in | 'a feeling is a torch': with = thing or person facing you, about = whole situation, by/at = what hit you, for = someone else's side; extends L15 and L17; mistakes angry to me, satisfied about, happy to you; with Review 12 (L34–36) | briefings/2026-12-24.html |
+| 37 | 2026-12-25 | agreeing and opinions: agree with / on / to / about, in my opinion | 'two people and a table': with = standing side by side, on = two hands on one paper, to = a nod, then action; in my opinion = inside my way of seeing; mistakes I'm agree, agree your idea, according to my opinion; no review due | briefings/2026-12-25.html |
 
 ## Mastery status
 
@@ -130,3 +132,4 @@ to the learner.
 | food and materials: made of / from / with, filled with, in soup | Taught, not yet assessed | Quiz pending |
 | itineraries and schedules: from–until / by / on time vs in time / ahead of, behind schedule | Taught, not yet assessed | Quiz + Cumulative Assessment 5 pending |
 | reactions: happy with / about / for, surprised by, angry with … about | Taught, not yet assessed | Quiz + Review 12 pending |
+| agreeing and opinions: agree with / on / to, in my opinion | Taught, not yet assessed | Quiz pending |
