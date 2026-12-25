@@ -44,6 +44,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 35 | 2026-12-23 | A weekend on Alishan: an area, not one mountain; forest railway from Chiayi (30 m) to Alishan (2,216 m), built for logging under Japanese rule; Harz railway comparison; 2009 typhoon, full line reopened 6 July 2024; sunrise train and sea of clouds, or fog; Tsou people, cafés and guesthouses | 'Mount Ali is one peak you climb' | on (the first day, time), by (the time it leaves), in time for (the sunrise), from … until (six, seven), behind (schedule) | briefings/2026-12-23.html |
 | 36 | 2026-12-24 | The art of giving a present: Lena brings a desk clock to the office gift exchange on 24 December; 送鐘/送終, 傘/散, one-dollar coin trick vs. the German knife-and-coin custom; politely refusing first, unwrapping later vs. German presents opened together on the 24th; food as a safe present | 'She didn't open it, so she didn't like it' | happy with, surprised by, angry with, serious about, disappointed with, happy for | briefings/2026-12-24.html |
 | 37 | 2026-12-25 | Pets, pet strollers and 毛小孩: Lena mistakes dogs in strollers for babies in a Taipei park on the 25 December holiday; 107,812 births vs. 251,926 dogs and cats registered in 2025 (cat registration compulsory since Jan 2025); MRT carrier/stroller size rules; German dog tickets and dog tax | 'Taiwanese people prefer dogs to children' | in (my opinion), agree with, agree on, agree to | briefings/2026-12-25.html |
+| 38 | 2026-12-26 | A lost wallet and lost property: Lena leaves her wallet on a bus; handing things in at a police station vs. the German Fundbüro; a student handed it in; finder may ask for up to one-tenth (Civil Code Art. 805) vs. German 5% / 3%; theft and scams do exist | 'So nobody steals in Taiwan!' | ask for, help with, thank for, ask about | briefings/2026-12-26.html |
 
 ## Vocabulary and expressions introduced
 
@@ -86,6 +87,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-23 | timber; landslide; a sea of clouds; narrow-gauge railway; guesthouse | "Funny thing — …"; "I have trust issues with trains."; "If you're lucky, …" (also "So what would the plan be?", "How early are we talking?") | 我們來得及看日出 → "We'll be in time for the sunrise" (not "on time to see", not "catch up the sunrise") |
 | 2026-12-24 | gift exchange / Secret Santa; superstitious; coin; unwrap; greedy | "You're kidding."; "You shouldn't have!"; "Problem solved." (also Don't take it personally; It's the thought that counts) | 我收到這個禮物很開心 → "I'm really happy with this present" / "I was so happy to get this" (not "happy to this gift") |
 | 2026-12-25 | pram / stroller; birth rate; carrier; register; practical | "Look again, though."; "That sounds familiar."; "I don't really agree with that." (also I thought so too, and then …; The numbers are true, but …) | 比起小孩,他們更喜歡狗 → "They like dogs more than children" / "They prefer dogs to children" (not "more like dogs") |
+| 2026-12-26 | wallet; hand in; reward; lost property office; honest | "Take a breath."; "You're not going to believe this."; "Fair enough." (also It turned up; I wouldn't say never) | 我把皮夾忘在公車上了 → "I left my wallet on the bus" (not "forgot my wallet on the bus") |
 
 ## Speaking practice
 
@@ -128,6 +130,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-23 | (1) Have you ever got up in the dark to see a sunrise? Was it worth it? (2) Two days, no car: where should Lena go, and what's the plan? (on the first day / by / from … until) (3) Do people in Taiwan plan every hour of a trip? (3–4 sentences) | Awaiting answers | — |
 | 2026-12-24 | (1) Which presents should I never give in Taiwan, and why? (2) What's the best present you've ever got? Why were you so happy with it? (3) "If you don't open my present, I think you don't like it" — explain the Taiwanese habit in 3–4 sentences. | Awaiting answers | — |
 | 2026-12-25 | (1) Is it strange to push a dog in a stroller? Why, or why not? (in my opinion) (2) "Taiwanese people prefer pets to children." Do you agree with her? (3–4 sentences) (3) Is there something your family can never agree on? | Awaiting answers | — |
+| 2026-12-26 | (1) Have you ever lost something important? What happened? (ask for / help with / thank for) (2) NT$1,000 on the street with no name: do I have to take it to the police? What would you do? (3) Is it easy for people in Taiwan to ask for help? (3–4 sentences) | Awaiting answers | — |
 
 ## Current estimated proficiency
 
