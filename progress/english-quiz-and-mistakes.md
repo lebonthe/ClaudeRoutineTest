@@ -62,6 +62,8 @@ concept as mastered without graded answers.
 | Review 12 (Lessons 34–36) | 2026-12-24 | 5 (filled with / made from; correct "made by wool" (of); there by 8:45 to be on time / in time; disappointed in you + strength; three sentences about a present) | Awaiting answers |
 | Preposition Lesson 37 (agree with / on / to, in my opinion) | 2026-12-25 | 5 (agreed ___ a name: on; don't agree ___ people who: with; ___ my opinion … agreed ___ buy it: In / to; correct "I'm agree your idea" (I agree with); explain agree with vs. agree to the schedule) | Awaiting answers |
 | Preposition Lesson 38 (ask for / about, help with, thank for) | 2026-12-26 | 5 (ask ___ an English one: for; help me ___ my suitcase: with; Thank you ___ ___ (wait): for waiting; correct "asked to the policeman the way, helped me my map" (asked the policeman the way / for directions, helped me with); explain ask for vs. ask about the job) | Awaiting answers |
+| Preposition Lesson 39 (sorry for / about / to, apologise to … for, complain to … about) | 2026-12-27 | 5 (sorry ___ breaking your cup: for; complain ___ the front desk: to; apologise ___ Lena ___ forgetting: to / for; correct "Sorry for late. I must apologise you." (for being late / I'm late, apologise to you); explain sorry for you (pity) vs. sorry about your cat) | Awaiting answers |
+| Review 13 (Lessons 37–39) | 2026-12-27 | 5 (agree ___ you / ___ a price: with / on; correct "According to my opinion" (In my opinion); thank you ___ helping me ___ the translation: for / with; sort ask, thank, help (no preposition) vs. apologise, complain, explain (to); message to a neighbour) | Awaiting answers |
 
 ## Graded results
 
