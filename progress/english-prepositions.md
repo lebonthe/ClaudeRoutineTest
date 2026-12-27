@@ -41,7 +41,8 @@ to the learner.
 - Lesson 37 (agreeing and opinions: agree with (view) / on (shared decision) / to (say yes, + verb) / about (topic), in my opinion) given 2026-12-25; quiz unanswered.
 - Lesson 38 (asking for help and thanking: ask (person) for / ask about / ask + person or question without preposition, help (person) with + noun / (to) + verb, thank (person) for + noun / -ing) given 2026-12-26; quiz unanswered.
 - Lesson 39 (apologising and complaining: sorry for (action) / about (situation) / to + verb, apologise to (person) for (action), complain to (person) about (topic), feel sorry for) given 2026-12-27 with Review 13 (Lessons 37–39, 5 questions); all unanswered.
-- Next lesson planned: Lesson 40 (Stage 5 — e.g. describing people and things: a man with / in / from, the one on the left; adjust once answers arrive). Next review: Review 14 after Lesson 42 (Lessons 40–42), together with Cumulative Assessment 6 (Lessons 36–42).
+- Lesson 40 (pointing someone out: with = has, in = wears, on the left / in the middle / at the back = stands, from = belongs to) given 2026-12-28; no review due; quiz unanswered.
+- Next lesson planned: Lesson 41 (Stage 5 — e.g. health and how you feel: allergic to, sick with, pain in, recover from; adjust once answers arrive). Next review: Review 14 after Lesson 42 (Lessons 40–42), together with Cumulative Assessment 6 (Lessons 36–42).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -94,6 +95,7 @@ to the learner.
 | 37 | 2026-12-25 | agreeing and opinions: agree with / on / to / about, in my opinion | 'two people and a table': with = standing side by side, on = two hands on one paper, to = a nod, then action; in my opinion = inside my way of seeing; mistakes I'm agree, agree your idea, according to my opinion; no review due | briefings/2026-12-25.html |
 | 38 | 2026-12-26 | help and thanks: ask for / ask about, help with, thank for | 'three hands': reaching (ask for), holding the same thing (help with), giving back (thank for); pattern verb + person + preposition + thing; extends L14 and L16; mistakes help me my English, asked to my colleague, thank you for help me; no review due | briefings/2026-12-26.html |
 | 39 | 2026-12-27 | apologising and complaining: sorry for / about / to, apologise to … for, complain to … about | 'parcel': whose door (to), what I did (for), what situation (about); I'm sorry for you = pity; mistakes apologised him, sorry for late, complained me the food; given with Review 13 (Lessons 37–39) | briefings/2026-12-27.html |
+| 40 | 2026-12-28 | describing and pointing out people and things: with / in / on the left / in the middle / at the back / from | 'finger on a group photo', three layers: body and things (with), clothes (in), place (on / in / at); extends L1, L22, L32; mistakes the wear glasses man, the man has a beard is…, in the left; no review due | briefings/2026-12-28.html |
 
 ## Mastery status
 
@@ -139,3 +141,4 @@ to the learner.
 | agreeing and opinions: agree with / on / to, in my opinion | Taught, not yet assessed | Quiz pending |
 | help and thanks: ask for / about, help with, thank for | Taught, not yet assessed | Quiz pending |
 | apologising and complaining: sorry for / about, apologise to … for, complain to … about | Taught, not yet assessed | Quiz + Review 13 pending |
+| pointing someone out: with / in / on the left / in the middle / at the back / from | Taught, not yet assessed | Quiz pending |

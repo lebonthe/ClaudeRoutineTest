@@ -46,6 +46,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 37 | 2026-12-25 | Pets, pet strollers and 毛小孩: Lena mistakes dogs in strollers for babies in a Taipei park on the 25 December holiday; 107,812 births vs. 251,926 dogs and cats registered in 2025 (cat registration compulsory since Jan 2025); MRT carrier/stroller size rules; German dog tickets and dog tax | 'Taiwanese people prefer dogs to children' | in (my opinion), agree with, agree on, agree to | briefings/2026-12-25.html |
 | 38 | 2026-12-26 | A lost wallet and lost property: Lena leaves her wallet on a bus; handing things in at a police station vs. the German Fundbüro; a student handed it in; finder may ask for up to one-tenth (Civil Code Art. 805) vs. German 5% / 3%; theft and scams do exist | 'So nobody steals in Taiwan!' | ask for, help with, thank for, ask about | briefings/2026-12-26.html |
 | 39 | 2026-12-27 | Why everyone says 不好意思: Sunday in a full café; three uses (excuse me / small apology / feeling bad about a favour), 對不起 for serious things, German Entschuldigung covers two of them; criticism that companies hide behind it; BBC 2018 feature via Taipei Times | 'Taiwanese people feel guilty all day long' | sorry for / about, apologise to, complain to / about, thank for | briefings/2026-12-27.html |
+| 40 | 2026-12-28 | Who is who in the family photo: kinship terms 伯伯 / 叔叔 / 舅舅 / 阿姨 / 阿公阿嬤, why side and age matter, greeting relatives one by one (叫人), calling strangers 阿姨 and 姐姐; old German Oheim | 'You call everyone auntie, so everyone here is related' | with, in, on the left, at the back, from | briefings/2026-12-28.html |
 
 ## Vocabulary and expressions introduced
 
@@ -90,6 +91,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-25 | pram / stroller; birth rate; carrier; register; practical | "Look again, though."; "That sounds familiar."; "I don't really agree with that." (also I thought so too, and then …; The numbers are true, but …) | 比起小孩,他們更喜歡狗 → "They like dogs more than children" / "They prefer dogs to children" (not "more like dogs") |
 | 2026-12-26 | wallet; hand in; reward; lost property office; honest | "Take a breath."; "You're not going to believe this."; "Fair enough." (also It turned up; I wouldn't say never) | 我把皮夾忘在公車上了 → "I left my wallet on the bus" (not "forgot my wallet on the bus") |
 | 2026-12-27 | counter; guilty; give someone a lift; do someone a favour; get past | "Half the time it just means…"; "By the way, …"; "That makes twelve." (also go to so much trouble; … though?) | 不好意思,麻煩你了 → "Thank you so much for your help" (after the favour) / "Sorry to bother you" (before it) |
+| 2026-12-28 | related (to); moustache; duty; greet; on my mother's side | "Okay, test me."; "That explains why…"; "It works like magic." (also There must be…; used to; may not like) | 穿紅色衣服的那個是我表哥 → "The one in red is my cousin" (no wear, no clothes) |
 
 ## Speaking practice
 
@@ -134,6 +136,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-25 | (1) Is it strange to push a dog in a stroller? Why, or why not? (in my opinion) (2) "Taiwanese people prefer pets to children." Do you agree with her? (3–4 sentences) (3) Is there something your family can never agree on? | Awaiting answers | — |
 | 2026-12-26 | (1) Have you ever lost something important? What happened? (ask for / help with / thank for) (2) NT$1,000 on the street with no name: do I have to take it to the police? What would you do? (3) Is it easy for people in Taiwan to ask for help? (3–4 sentences) | Awaiting answers | — |
 | 2026-12-27 | (1) When was the last time you really had to apologise to someone? What did you say? (2) What do people in Taiwan do if the food is bad? (3–4 sentences) (3) Is saying 不好意思 all the time polite, or a way to avoid responsibility? Opinion + example | Awaiting answers | — |
+| 2026-12-28 | (1) Do you have a family photo? Tell me who is who (three people; with / in / on the left). (2) Did you have to greet every relative as a child? How did you feel about it? (3–4 sentences) (3) "If a stranger called me 'auntie' in Germany, I'd be offended": explain the habit and when not to use it | Awaiting answers | — |
 
 ## Current estimated proficiency
 

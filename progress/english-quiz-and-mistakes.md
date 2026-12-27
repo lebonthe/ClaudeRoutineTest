@@ -64,6 +64,7 @@ concept as mastered without graded answers.
 | Preposition Lesson 38 (ask for / about, help with, thank for) | 2026-12-26 | 5 (ask ___ an English one: for; help me ___ my suitcase: with; Thank you ___ ___ (wait): for waiting; correct "asked to the policeman the way, helped me my map" (asked the policeman the way / for directions, helped me with); explain ask for vs. ask about the job) | Awaiting answers |
 | Preposition Lesson 39 (sorry for / about / to, apologise to … for, complain to … about) | 2026-12-27 | 5 (sorry ___ breaking your cup: for; complain ___ the front desk: to; apologise ___ Lena ___ forgetting: to / for; correct "Sorry for late. I must apologise you." (for being late / I'm late, apologise to you); explain sorry for you (pity) vs. sorry about your cat) | Awaiting answers |
 | Review 13 (Lessons 37–39) | 2026-12-27 | 5 (agree ___ you / ___ a price: with / on; correct "According to my opinion" (In my opinion); thank you ___ helping me ___ the translation: for / with; sort ask, thank, help (no preposition) vs. apologise, complain, explain (to); message to a neighbour) | Awaiting answers |
+| Preposition Lesson 40 (with / in / on the left / in the middle / from) | 2026-12-28 | 5 (girl ___ the yellow raincoat: in; ___ the middle / ___ the right: in / on; a room ___ a balcony: with; correct "The man has long hair is stand in the left." (The man with long hair is standing on the left); explain the boy in the box vs. with the box) | Awaiting answers |
 
 ## Graded results
 
