@@ -47,6 +47,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 38 | 2026-12-26 | A lost wallet and lost property: Lena leaves her wallet on a bus; handing things in at a police station vs. the German Fundbüro; a student handed it in; finder may ask for up to one-tenth (Civil Code Art. 805) vs. German 5% / 3%; theft and scams do exist | 'So nobody steals in Taiwan!' | ask for, help with, thank for, ask about | briefings/2026-12-26.html |
 | 39 | 2026-12-27 | Why everyone says 不好意思: Sunday in a full café; three uses (excuse me / small apology / feeling bad about a favour), 對不起 for serious things, German Entschuldigung covers two of them; criticism that companies hide behind it; BBC 2018 feature via Taipei Times | 'Taiwanese people feel guilty all day long' | sorry for / about, apologise to, complain to / about, thank for | briefings/2026-12-27.html |
 | 40 | 2026-12-28 | Who is who in the family photo: kinship terms 伯伯 / 叔叔 / 舅舅 / 阿姨 / 阿公阿嬤, why side and age matter, greeting relatives one by one (叫人), calling strangers 阿姨 and 姐姐; old German Oheim | 'You call everyone auntie, so everyone here is related' | with, in, on the left, at the back, from | briefings/2026-12-28.html |
+| 41 | 2026-12-29 | "Drink more hot water" (多喝熱水) and traditional Chinese medicine: Lena has a cold, you bring ginger chicken soup; reasons for the hot-water habit, cooling / warming foods, Chinese-medicine doctors licensed and covered by health insurance, acupuncture, the 多喝熱水 boyfriend joke | 'People here see a Chinese-medicine doctor instead of a real one' | in bed with, pain in, good for / tea for, recover from, allergic to |
 
 ## Vocabulary and expressions introduced
 
@@ -92,6 +93,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-26 | wallet; hand in; reward; lost property office; honest | "Take a breath."; "You're not going to believe this."; "Fair enough." (also It turned up; I wouldn't say never) | 我把皮夾忘在公車上了 → "I left my wallet on the bus" (not "forgot my wallet on the bus") |
 | 2026-12-27 | counter; guilty; give someone a lift; do someone a favour; get past | "Half the time it just means…"; "By the way, …"; "That makes twelve." (also go to so much trouble; … though?) | 不好意思,麻煩你了 → "Thank you so much for your help" (after the favour) / "Sorry to bother you" (before it) |
 | 2026-12-28 | related (to); moustache; duty; greet; on my mother's side | "Okay, test me."; "That explains why…"; "It works like magic." (also There must be…; used to; may not like) | 穿紅色衣服的那個是我表哥 → "The one in red is my cousin" (no wear, no clothes) |
+| 2026-12-29 | herbal tea; ginger; licence; injury; acupuncture | "You sound terrible."; "That came out wrong."; "…and nothing else" (also It's not about…; whenever; I can't prove it helped) | 我身體不舒服，今天想請假 → "I'm not feeling well. Could I take the day off?" (not "my body is not comfortable", not "ask a holiday") |
 
 ## Speaking practice
 
@@ -137,6 +139,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-26 | (1) Have you ever lost something important? What happened? (ask for / help with / thank for) (2) NT$1,000 on the street with no name: do I have to take it to the police? What would you do? (3) Is it easy for people in Taiwan to ask for help? (3–4 sentences) | Awaiting answers | — |
 | 2026-12-27 | (1) When was the last time you really had to apologise to someone? What did you say? (2) What do people in Taiwan do if the food is bad? (3–4 sentences) (3) Is saying 不好意思 all the time polite, or a way to avoid responsibility? Opinion + example | Awaiting answers | — |
 | 2026-12-28 | (1) Do you have a family photo? Tell me who is who (three people; with / in / on the left). (2) Did you have to greet every relative as a child? How did you feel about it? (3–4 sentences) (3) "If a stranger called me 'auntie' in Germany, I'd be offended": explain the habit and when not to use it | Awaiting answers | — |
+| 2026-12-29 | (1) What do you do when you have a cold? Three things (for / with / in) (2) Have you ever been to a Chinese-medicine doctor? Did it help? (3–4 sentences) (3) "The hot-water thing is just superstition." Do you agree? Opinion + one reason | Awaiting answers | — |
 
 ## Current estimated proficiency
 
