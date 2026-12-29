@@ -43,7 +43,8 @@ to the learner.
 - Lesson 39 (apologising and complaining: sorry for (action) / about (situation) / to + verb, apologise to (person) for (action), complain to (person) about (topic), feel sorry for) given 2026-12-27 with Review 13 (Lessons 37–39, 5 questions); all unanswered.
 - Lesson 40 (pointing someone out: with = has, in = wears, on the left / in the middle / at the back = stands, from = belongs to) given 2026-12-28; no review due; quiz unanswered.
 - Lesson 41 (health: allergic to, in bed with, a pain in, suffer / recover from, something for) given 2026-12-29; no review due; quiz unanswered.
-- Next lesson planned: Lesson 42 (Stage 5 — e.g. money and payments: spend on, pay for, borrow from, lend to, save for; adjust once answers arrive). Next review: Review 14 after Lesson 42 (Lessons 40–42), together with Cumulative Assessment 6 (Lessons 36–42).
+- Lesson 42 (money: borrow from, lend to, spend on, pay for, save for) given 2026-12-30 with Review 14 (Lessons 40–42) and Cumulative Assessment 6 (Lessons 36–42); all unanswered.
+- Next lesson planned: Lesson 43 (Stage 5 — e.g. plans and invitations: invite to, join for, look forward to, up for; adjust once answers arrive). Next review: Review 15 after Lesson 45 (Lessons 43–45). Next cumulative assessment: 7 after Lesson 49 (Lessons 43–49).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -98,6 +99,7 @@ to the learner.
 | 39 | 2026-12-27 | apologising and complaining: sorry for / about / to, apologise to … for, complain to … about | 'parcel': whose door (to), what I did (for), what situation (about); I'm sorry for you = pity; mistakes apologised him, sorry for late, complained me the food; given with Review 13 (Lessons 37–39) | briefings/2026-12-27.html |
 | 40 | 2026-12-28 | describing and pointing out people and things: with / in / on the left / in the middle / at the back / from | 'finger on a group photo', three layers: body and things (with), clothes (in), place (on / in / at); extends L1, L22, L32; mistakes the wear glasses man, the man has a beard is…, in the left; no review due | briefings/2026-12-28.html |
 | 41 | 2026-12-29 | health and how you feel: allergic to / in bed with / a pain in / suffer from, recover from / something for | 'a doctor's form with five boxes': trigger (to), guest (with), place (in), exit or source (from), medicine (for); extends L14, L17, L21; tired from vs. tired of, good for vs. good to, get over without preposition; mistakes allergic with, my knee is pain, good to cough; no review due | briefings/2026-12-29.html |
+| 42 | 2026-12-30 | money: borrow from / lend to / spend on / pay for / save for; no preposition: lend me, pay the bill, owe you | 'follow the coin': out of a pocket (from), into a pocket (to), landing on a thing (on), swapped or saved for something (for); extends L13, L14, L29; paid the waiter vs. paid for the waiter, lunch is on me; mistakes borrow me, paid the dinner, spent money to buy / for books; with Review 14 (L40–42) and Cumulative Assessment 6 (L36–42) | briefings/2026-12-30.html |
 
 ## Mastery status
 
@@ -145,3 +147,4 @@ to the learner.
 | apologising and complaining: sorry for / about, apologise to … for, complain to … about | Taught, not yet assessed | Quiz + Review 13 pending |
 | pointing someone out: with / in / on the left / in the middle / at the back / from | Taught, not yet assessed | Quiz pending |
 | health: allergic to / in bed with / a pain in / recover from / something for | Taught, not yet assessed | Quiz pending |
+| money: borrow from / lend to / spend on / pay for / save for | Taught, not yet assessed | Quiz + Review 14 + Cumulative Assessment 6 pending |
