@@ -49,6 +49,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 40 | 2026-12-28 | Who is who in the family photo: kinship terms 伯伯 / 叔叔 / 舅舅 / 阿姨 / 阿公阿嬤, why side and age matter, greeting relatives one by one (叫人), calling strangers 阿姨 and 姐姐; old German Oheim | 'You call everyone auntie, so everyone here is related' | with, in, on the left, at the back, from | briefings/2026-12-28.html |
 | 41 | 2026-12-29 | "Drink more hot water" (多喝熱水) and traditional Chinese medicine: Lena has a cold, you bring ginger chicken soup; reasons for the hot-water habit, cooling / warming foods, Chinese-medicine doctors licensed and covered by health insurance, acupuncture, the 多喝熱水 boyfriend joke | 'People here see a Chinese-medicine doctor instead of a real one' | in bed with, pain in, good for / tea for, recover from, allergic to |
 | 42 | 2026-12-30 | Fighting over the bill (搶著付帳): after a late lunch; taking turns to treat, splitting the bill with an app among younger people, German "together or separate?", paying secretly on the way to the toilet, how to say you'd rather split, wedding envelopes: even amounts, no four | 'The two men shouting at the counter are having an argument' | pay for, borrow from, save for, spend on / on me, fight over |
+| 43 | 2026-12-31 | Which animal are you? (生肖) and Tai Sui (安太歲): on the way to the fireworks past a temple poster; Lena, born January 1997, is a Rat, not an Ox (year starts at Lunar New Year), rat-on-the-ox story, own animal year = be careful, mother signs you up like insurance, Dragon babies: ~229,000 in 2012 but 134,856 in 2024; Year of the Goat from 6 Feb 2027 | 'Goats will have a great year because it is theirs' | look forward to, hope for, congratulations on, good luck with, depend on |
 
 ## Vocabulary and expressions introduced
 
@@ -96,6 +97,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-28 | related (to); moustache; duty; greet; on my mother's side | "Okay, test me."; "That explains why…"; "It works like magic." (also There must be…; used to; may not like) | 穿紅色衣服的那個是我表哥 → "The one in red is my cousin" (no wear, no clothes) |
 | 2026-12-29 | herbal tea; ginger; licence; injury; acupuncture | "You sound terrible."; "That came out wrong."; "…and nothing else" (also It's not about…; whenever; I can't prove it helped) | 我身體不舒服，今天想請假 → "I'm not feeling well. Could I take the day off?" (not "my body is not comfortable", not "ask a holiday") |
 | 2026-12-30 | wallet; owe; split the bill; treat; even / odd number | "Lunch is on me."; "Let's go Dutch."; "…and I won't discuss it." (also I feel like…; What if I don't want to…?; anything I should never do?) | 今天我請客 → "It's on me today. / It's my treat." (not "I invite"; cf. German Ich lade dich ein) |
+| 2026-12-31 | star sign / zodiac animal; clash with; sign somebody up (for); insurance; superstitious | "I can live with that."; "Thanks a lot!" (ironic); "It's the opposite." (also That used to work; have your name put on a list; not even a dragon) | 我屬龍 → "I was born in the Year of the Dragon. / I'm a Dragon." (not "I belong to dragon") |
 
 ## Speaking practice
 
@@ -143,6 +145,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-28 | (1) Do you have a family photo? Tell me who is who (three people; with / in / on the left). (2) Did you have to greet every relative as a child? How did you feel about it? (3–4 sentences) (3) "If a stranger called me 'auntie' in Germany, I'd be offended": explain the habit and when not to use it | Awaiting answers | — |
 | 2026-12-29 | (1) What do you do when you have a cold? Three things (for / with / in) (2) Have you ever been to a Chinese-medicine doctor? Did it help? (3–4 sentences) (3) "The hot-water thing is just superstition." Do you agree? Opinion + one reason | Awaiting answers | — |
 | 2026-12-30 | (1) When you eat out with friends, who usually pays? (pay for / split) (2) What do you spend too much money on, and what are you saving for? (3–4 sentences) (3) "Fighting over the bill is just a show." Do you agree? Opinion + example | Awaiting answers | — |
+| 2026-12-31 | (1) Which animal are you, and does it fit you? (I was born in…) (2) What are you looking forward to in 2027, and what are you hoping for? (3–4 sentences) (3) "People with university degrees who pay a temple for good luck?" Explain it to Lena in 3–4 sentences | Awaiting answers | — |
 
 ## Current estimated proficiency
 
