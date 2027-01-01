@@ -51,6 +51,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 42 | 2026-12-30 | Fighting over the bill (搶著付帳): after a late lunch; taking turns to treat, splitting the bill with an app among younger people, German "together or separate?", paying secretly on the way to the toilet, how to say you'd rather split, wedding envelopes: even amounts, no four | 'The two men shouting at the counter are having an argument' | pay for, borrow from, save for, spend on / on me, fight over |
 | 43 | 2026-12-31 | Which animal are you? (生肖) and Tai Sui (安太歲): on the way to the fireworks past a temple poster; Lena, born January 1997, is a Rat, not an Ox (year starts at Lunar New Year), rat-on-the-ox story, own animal year = be careful, mother signs you up like insurance, Dragon babies: ~229,000 in 2012 but 134,856 in 2024; Year of the Goat from 6 Feb 2027 | 'Goats will have a great year because it is theirs' | look forward to, hope for, congratulations on, good luck with, depend on |
 | 44 | 2027-01-01 | Why is it the year 116? (民國紀年): New Year's Day brunch at your flat, Lena finds a receipt from year 115; counting from 1912, + 1911; used on forms, ID cards, receipts, not between friends; born 1997 = 86, which a German hears as 1986; year-100 computer problem in 2011; flag ceremony, first sunrise, Elephant Mountain walk | 'Is that a mistake? Did I sleep that long?' | invite to, busy with, up for, up to, join for, say no to |
+| 45 | 2027-01-02 | KTV on a rainy Saturday: hike put off until next Saturday, KTV instead; private room by the hour vs. karaoke bar, food in the room, families and Taiwanese oldies, tambourine, cheaper afternoons, '99 Luftballons'; Cashbox 1989, Holiday 1993, 1,603 businesses | 'I'm not singing in front of a whole bar' (karaoke = public) | put off until, because of, instead (of), in front of, come for, from … to |
 
 ## Vocabulary and expressions introduced
 
@@ -100,6 +101,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-30 | wallet; owe; split the bill; treat; even / odd number | "Lunch is on me."; "Let's go Dutch."; "…and I won't discuss it." (also I feel like…; What if I don't want to…?; anything I should never do?) | 今天我請客 → "It's on me today. / It's my treat." (not "I invite"; cf. German Ich lade dich ein) |
 | 2026-12-31 | star sign / zodiac animal; clash with; sign somebody up (for); insurance; superstitious | "I can live with that."; "Thanks a lot!" (ironic); "It's the opposite." (also That used to work; have your name put on a list; not even a dragon) | 我屬龍 → "I was born in the Year of the Dragon. / I'm a Dragon." (not "I belong to dragon") |
 | 2027-01-01 | receipt; form; digit; have trouble (with); viewpoint | "I'm in!"; "I'll be with you in a minute."; "No hurry." (also That's why it's good to…; You could also just…; Like…, but only in Taiwan?) | 我是民國 79 年出生的 → "I was born in 1990." (not "in 79") |
+| 2027-01-02 | pour; sober; private room; duet; warm up | "It's not really my thing."; "I'll give it a go."; "Can I take a rain check?" (also It's more like…; What if…?; That's why I didn't…) | 我唱歌很難聽 → "I'm a terrible singer." (not "My singing is hard to listen") |
 
 ## Speaking practice
 
@@ -149,6 +151,7 @@ topics (night markets, xiaolongbao, bubble tea). Progress from A2–B1 toward B2
 | 2026-12-30 | (1) When you eat out with friends, who usually pays? (pay for / split) (2) What do you spend too much money on, and what are you saving for? (3–4 sentences) (3) "Fighting over the bill is just a show." Do you agree? Opinion + example | Awaiting answers | — |
 | 2026-12-31 | (1) Which animal are you, and does it fit you? (I was born in…) (2) What are you looking forward to in 2027, and what are you hoping for? (3–4 sentences) (3) "People with university degrees who pay a temple for good luck?" Explain it to Lena in 3–4 sentences | Awaiting answers | — |
 | 2027-01-01 | (1) Explain to Lena how to fill in 年／月／日 at the bank (born 20 January 1997) (2) Invite Lena to something next weekend, with a smaller offer (3–4 sentences; invite to / join us for / up for) (3) "Two calendars at the same time?" Opinion + one reason | Awaiting answers | — |
+| 2027-01-02 | (1) KTV vs. karaoke bar in three sentences (2) Call Lena: you have a cold, put the trip off, suggest something else (because of / put … off until / instead) (3) "Do people really enjoy listening to others?" Opinion + example | Awaiting answers | — |
 
 ## Current estimated proficiency
 

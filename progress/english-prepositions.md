@@ -46,7 +46,8 @@ to the learner.
 - Lesson 42 (money: borrow from, lend to, spend on, pay for, save for) given 2026-12-30 with Review 14 (Lessons 40–42) and Cumulative Assessment 6 (Lessons 36–42); all unanswered.
 - Lesson 43 (congratulations, hopes and wishes: congratulations on, look forward to + noun / -ing, hope for, good luck with; wish somebody something without a preposition) given 2026-12-31; no review due; quiz unanswered.
 - Lesson 44 (invitations and plans: invite to / for, join somebody for, up for vs. up to, busy with; no preposition: join us, busy + -ing) given 2027-01-01; no review due; quiz unanswered.
-- Next lesson planned: Lesson 45 with Review 15 (Lessons 43–45) (Stage 5 — e.g. changing plans: put off until, call off, instead of, because of; adjust once answers arrive). Next cumulative assessment: 7 after Lesson 49 (Lessons 43–49).
+- Lesson 45 (changing plans: put off until, call off, instead of, because of vs. because, move from … to) given 2027-01-02 with Review 15 (Lessons 43–45); all unanswered.
+- Next lesson planned: Lesson 46 (Stage 5 — e.g. describing a place or event in a presentation or e-mail: attached to, in reply to, on behalf of; adjust once answers arrive). Next review: Review 16 after Lesson 48 (Lessons 46–48). Next cumulative assessment: 7 after Lesson 49 (Lessons 43–49).
 - First review (Lessons 1–3) given 2026-11-18 as a 5-question mixed set; unanswered.
 - Review 2 (Lessons 4–6) given 2026-11-23 as a 5-question mixed set; unanswered.
 - Review 3 (Lessons 7–9) given 2026-11-26; unanswered.
@@ -104,6 +105,7 @@ to the learner.
 | 42 | 2026-12-30 | money: borrow from / lend to / spend on / pay for / save for; no preposition: lend me, pay the bill, owe you | 'follow the coin': out of a pocket (from), into a pocket (to), landing on a thing (on), swapped or saved for something (for); extends L13, L14, L29; paid the waiter vs. paid for the waiter, lunch is on me; mistakes borrow me, paid the dinner, spent money to buy / for books; with Review 14 (L40–42) and Cumulative Assessment 6 (L36–42) | briefings/2026-12-30.html |
 | 43 | 2026-12-31 | congratulations, hopes and wishes: congratulations on / look forward to (+ -ing) / hope for / good luck with; no preposition: wish you luck, hope (that) you have | 'the door at midnight': hand on what is done (on), eyes on the road to what is coming (to), empty hand for the uncertain (for), luck at your side (with); extends L14, L16, L38, L42; looking forward to vs. hoping for a pay rise; mistakes look forward to see, congratulations for, I hope you a happy new year; no review due | briefings/2026-12-31.html |
 | 44 | 2027-01-01 | invitations and plans: invite to (event) / for (meal, drink), join somebody for, be up for vs. be up to somebody, busy with; no preposition: join us, busy cooking | 'the front door': path to it (to), what is on the table (for), already on your feet (up for), hands full (with); extends L14, L31, L38; mistakes invite you eat dinner, join with us, busy for my work; no review due | briefings/2027-01-01.html |
+| 45 | 2027-01-02 | changing plans: put off until / call off / move from … to / instead of + noun or -ing / because of vs. because; no preposition: cancel, postpone; instead at the end | 'the calendar on the fridge': magnet comes off (off), empty squares (until), another magnet takes its place (instead of), finger at the reason (because of); 'it' goes in the middle; put off to also heard; mistakes because of it rained, put off it, instead of go; with Review 15 (L43–45) | briefings/2027-01-02.html |
 
 ## Mastery status
 
@@ -154,3 +156,4 @@ to the learner.
 | money: borrow from / lend to / spend on / pay for / save for | Taught, not yet assessed | Quiz + Review 14 + Cumulative Assessment 6 pending |
 | congratulations, hopes and wishes: congratulations on / look forward to + -ing / hope for / good luck with / wish + person | Taught, not yet assessed | Quiz pending |
 | invitations and plans: invite to / join for / up for vs. up to / busy with | Taught, not yet assessed | Quiz pending |
+| changing plans: put off until / call off / instead of / because of vs. because | Taught, not yet assessed | Quiz + Review 15 pending |
